@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about NDIS Insurance scheme's accessibility features and patient support services designed for people with disabilities.">
+    <title>Accessibility and Patient Support - NDIS Insurance scheme</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Internal Styles -->
+    <style>
+/* CSS Variables */
+:root {
+    --primary-purple: #6B2C91; --primary-purple-dark: #4A1F6A; --primary-purple-light: #E8D5F2;
+    --secondary-teal: #00A4B5; --secondary-teal-dark: #007A8A; --secondary-teal-light: #B8E5EA;
+    --accent-orange: #F57C00; --accent-orange-light: #FFF3E0;
+    --white: #FFFFFF; --off-white: #F5F5F5; --light-gray: #E0E0E0; --medium-gray: #757575; --dark-gray: #333333; --black: #000000;
+    --error-red: #D32F2F; --success-green: #388E3C;
+    --font-heading: 'Montserrat', Arial, sans-serif; --font-body: 'Open Sans', Arial, sans-serif;
+    --space-xs: 4px; --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px;
+    --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-xl: 28px;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.08); --shadow-md: 0 4px 12px rgba(0,0,0,0.1); --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+    --transition-fast: 200ms ease; --transition-medium: 300ms ease-in-out;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 20px; scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-size: 20px; line-height: 1.6; color: var(--dark-gray); background-color: var(--white); }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary-purple); color: var(--white); padding: 8px 16px; text-decoration: none; z-index: 10000; font-weight: 600; border-radius: 0 0 var(--radius-md) 0; }
+.skip-link:focus { top: 0; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 600; line-height: 1.3; color: var(--black); margin-bottom: var(--space-md); }
+p { margin-bottom: var(--space-md); }
+.lead { font-size: 18px; color: #555; margin-bottom: var(--space-xl); }
+a { color: var(--primary-purple); text-decoration: underline; transition: color var(--transition-fast); }
+a:hover { color: var(--primary-purple-dark); }
+a:focus { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+.container { max-width: 1600px; margin: 0 auto; padding: 0 var(--space-lg); }
+.section { padding: var(--space-2xl) 0; }
+.section-alt { background-color: var(--off-white); }
+.top-bar { background-color: var(--dark-gray); color: var(--white); padding: var(--space-sm) 0; font-size: 14px; }
+.main-header { background-color: var(--white); box-shadow: var(--shadow-sm); position: sticky; top: 0; z-index: 1000; }
+.header-content { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+.logo { display: flex; align-items: center; gap: var(--space-md); text-decoration: none; }
+.logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 24px; font-weight: bold; }
+.logo-text { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--primary-purple); text-decoration: none; }
+.main-nav ul { display: flex; list-style: none; gap: var(--space-xl); }
+.main-nav a { text-decoration: none; color: var(--dark-gray); font-weight: 600; font-size: 15px; padding: var(--space-sm) 0; position: relative; }
+.main-nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background-color: var(--primary-purple); transition: width var(--transition-fast); }
+.main-nav a:hover, .main-nav a.active { color: var(--primary-purple); }
+.main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: var(--space-sm); font-size: 24px; color: var(--primary-purple); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm); padding: 14px 28px; font-family: var(--font-body); font-size: 16px; font-weight: 600; text-decoration: none; border-radius: var(--radius-lg); border: none; cursor: pointer; transition: all var(--transition-fast); }
+.btn-primary { background-color: var(--primary-purple); color: var(--white); }
+.btn-primary:hover { background-color: var(--primary-purple-dark); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn-secondary { background-color: transparent; color: var(--primary-purple); border: 2px solid var(--primary-purple); }
+.btn-secondary:hover { background-color: var(--primary-purple); color: var(--white); }
+.btn-white { background-color: var(--white); color: var(--primary-purple); }
+.btn-white:hover { background-color: var(--off-white); transform: translateY(-2px); }
+
+/* Page Header */
+.page-header { background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-purple-dark) 100%); color: var(--white); padding: var(--space-3xl) 0; text-align: center; }
+.page-header h1 { color: var(--white); margin-bottom: var(--space-sm); }
+.page-header .lead { color: rgba(255,255,255,0.9); margin-bottom: 0; }
+
+/* Breadcrumb */
+.breadcrumb { background-color: var(--off-white); padding: var(--space-md) 0; font-size: 14px; }
+.breadcrumb a { color: var(--medium-gray); text-decoration: none; }
+.breadcrumb a:hover { color: var(--primary-purple); text-decoration: underline; }
+.breadcrumb span { color: var(--dark-gray); font-weight: 600; }
+.breadcrumb .separator { margin: 0 var(--space-sm); color: var(--medium-gray); }
+
+/* Accent Image */
+.accent-image { width: 100%; max-width: 800px; height: auto; max-height: 400px; object-fit: cover; border-radius: var(--radius-xl); margin: var(--space-xl) auto; display: block; border: 1px solid var(--light-gray); }
+
+/* 3-Column Card Grid */
+.card-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); margin-top: var(--space-xl); }
+
+/* Feature Cards */
+.feature-card { background-color: var(--white); border: 1px solid var(--light-gray); border-radius: var(--radius-md); padding: var(--space-xl); text-align: center; transition: all var(--transition-fast); box-shadow: var(--shadow-sm); }
+.feature-card:hover { box-shadow: var(--shadow-md); border-color: var(--primary-purple-light); transform: translateY(-2px); }
+.feature-card .card-icon { width: 64px; height: 64px; background-color: var(--primary-purple); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto var(--space-lg); color: var(--white); }
+.feature-card h3 { color: var(--dark-gray); font-size: 18px; font-weight: 600; margin-bottom: var(--space-md); }
+.feature-card ul { list-style: none; padding: 0; margin: 0; text-align: left; }
+.feature-card li { color: var(--medium-gray); padding: var(--space-xs) 0; font-size: 14px; line-height: 1.5; }
+.feature-card p { color: var(--medium-gray); font-size: 14px; line-height: 1.6; margin: 0; }
+
+/* 2x2 Grid */
+.card-grid-2x2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-xl); margin-top: var(--space-xl); }
+
+/* Info Cards - Horizontal */
+.card-list { display: flex; flex-direction: column; gap: var(--space-md); margin-top: var(--space-xl); }
+.info-card { background-color: var(--white); border: 1px solid var(--light-gray); border-radius: var(--radius-md); padding: var(--space-lg); display: flex; align-items: flex-start; gap: var(--space-lg); transition: all var(--transition-fast); box-shadow: var(--shadow-sm); }
+.info-card:hover { box-shadow: var(--shadow-md); border-color: var(--primary-purple-light); }
+.info-card-icon { width: 48px; height: 48px; background-color: var(--primary-purple-light); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; color: var(--primary-purple); }
+.info-card-content { flex: 1; }
+.info-card h4 { color: var(--dark-gray); font-size: 16px; font-weight: 600; margin-bottom: var(--space-sm); }
+.info-card p { color: var(--medium-gray); font-size: 14px; line-height: 1.6; margin: 0; }
+
+/* Section Titles */
+.section-title-alt { color: var(--dark-gray); font-size: 24px; font-weight: 600; margin-bottom: var(--space-sm); }
+.section-subtitle { color: var(--medium-gray); font-size: 16px; margin-bottom: var(--space-xl); }
+
+/* Callout */
+.callout-large { background-color: var(--primary-purple-light); border: 1px solid var(--primary-purple); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-xl) 0; display: flex; align-items: flex-start; gap: var(--space-md); }
+.callout-large .callout-title { color: var(--primary-purple); font-weight: 600; margin-bottom: var(--space-xs); }
+.callout-large p { color: var(--medium-gray); margin: 0; }
+
+/* Accordion */
+.accordion-container { max-width: 900px; margin: var(--space-xl) auto; }
+.accordion-item { background-color: var(--white); border: 1px solid var(--light-gray); border-radius: var(--radius-md); margin-bottom: var(--space-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+.accordion-header { width: 100%; padding: var(--space-lg); background-color: var(--white); border: none; text-align: left; font-family: var(--font-heading); font-size: 15px; font-weight: 600; color: var(--dark-gray); cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background-color var(--transition-fast); }
+.accordion-header:hover { background-color: var(--off-white); }
+.accordion-icon { font-size: 20px; color: var(--primary-purple); transition: transform var(--transition-fast); }
+.accordion-item.active .accordion-icon { transform: rotate(45deg); }
+.accordion-content { max-height: 0; overflow: hidden; transition: max-height var(--transition-medium); }
+.accordion-item.active .accordion-content { max-height: 500px; }
+.accordion-body { padding: 0 var(--space-lg) var(--space-lg); color: var(--medium-gray); font-size: 14px; line-height: 1.6; }
+
+/* CTA Section */
+.cta-section { background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-purple-dark) 100%); color: var(--white); padding: var(--space-3xl) var(--space-lg); text-align: center; }
+.cta-section h2 { color: var(--white); margin-bottom: var(--space-md); }
+.cta-section p { color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto var(--space-xl); }
+
+/* Footer */
+.main-footer { background-color: var(--dark-gray); color: var(--white); padding-top: var(--space-3xl); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: var(--space-2xl); padding-bottom: var(--space-3xl); }
+.footer-brand .logo-text { color: var(--white); }
+.footer-brand p { color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: var(--space-lg); }
+.social-links { display: flex; gap: var(--space-md); }
+.social-links a { width: 40px; height: 40px; background-color: rgba(255,255,255,0.1); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none; transition: background-color var(--transition-fast); }
+.social-links a:hover { background-color: var(--primary-purple); }
+.footer-column h4 { color: var(--white); font-size: 16px; margin-bottom: var(--space-lg); }
+.footer-column ul { list-style: none; }
+.footer-column li { margin-bottom: var(--space-sm); }
+.footer-column a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 14px; transition: color var(--transition-fast); }
+.footer-column a:hover { color: var(--white); text-decoration: underline; }
+.footer-bottom { background-color: #222; padding: var(--space-lg) 0; text-align: center; }
+.footer-bottom p { color: rgba(255,255,255,0.6); font-size: 14px; margin: 0; }
+
+/* Back to Top */
+.back-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background-color: var(--primary-purple); color: var(--white); border: none; border-radius: var(--radius-lg); cursor: pointer; font-size: 20px; opacity: 0; visibility: hidden; transition: all var(--transition-fast); z-index: 999; }
+.back-to-top.visible { opacity: 1; visibility: visible; }
+.back-to-top:hover { background-color: var(--primary-purple-dark); transform: translateY(-4px); }
+.special{
+    text-align: center;
+    font-size: 48px;
+    margin: 0 auto 1rem;
+    display: block;
+}
+
+/* Communication Support Grid */
+.comm-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.comm-card {
+    background: var(--white);
+    border: 3px double var(--primary-purple);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-fast);
+}
+.comm-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+.comm-icon {
+    font-size: 40px;
+    margin-bottom: 1rem;
+}
+.comm-card h4 {
+    color: var(--primary-purple);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    font-size: 18px;
+}
+.comm-card p {
+    font-size: 14px;
+    color: var(--medium-gray);
+    margin: 0;
+    line-height: 1.5;
+}
+@media (max-width: 768px) {
+    .comm-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 576px) {
+    .comm-grid { grid-template-columns: 1fr; }
+}
+.third, .fourth, .fifth, .sixth, .seventh{
+    text-align: center;
+    justify-content: center;
+    border: 3px double var(--primary-purple);
+    padding: 1.5rem;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-fast);
+}
+.third:hover, .fourth:hover, .fifth:hover, .sixth:hover, .seventh:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Support Services 2x2 Grid */
+.support-services {
+    margin-bottom: 4rem;
+}
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+.support-card {
+    background: var(--white);
+    border: 3px double var(--primary-purple);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-fast);
+}
+.support-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+.support-icon {
+    font-size: 40px;
+    margin-bottom: 1rem;
+    display: block;
+}
+.support-card h4 {
+    color: var(--primary-purple);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    font-size: 18px;
+}
+.support-card p {
+    font-size: 14px;
+    color: var(--medium-gray);
+    margin: 0;
+    line-height: 1.5;
+}
+@media (max-width: 768px) {
+    .support-grid { grid-template-columns: 1fr; }
+}
+img { max-width: 100%; height: auto; display: block; }
+
+/* Responsive */
+@media (max-width: 991px) {
+    .menu-toggle { display: block; }
+    .main-nav { position: fixed; top: 80px; left: 0; width: 100%; background-color: var(--white); box-shadow: var(--shadow-md); padding: var(--space-lg); transform: translateY(-100%); opacity: 0; visibility: hidden; transition: all var(--transition-medium); }
+    .main-nav.active { transform: translateY(0); opacity: 1; visibility: visible; }
+    .main-nav ul { flex-direction: column; gap: var(--space-md); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .card-grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .card-grid-2x2 { grid-template-columns: 1fr; }
+    .info-card { flex-direction: column; text-align: center; }
+    .info-card-icon { margin: 0 auto; }
+    h1 { font-size: 28px; } h2 { font-size: 24px; }
+}
+@media (max-width: 576px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .card-grid-3 { grid-template-columns: 1fr; }
+    .section { padding: var(--space-md) 0; }
+    .accent-image { max-height: 250px; }
+}
+:focus-visible { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+</style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Healthcare for everyone. Accessibility is our priority.</span>
+        </div>
+    </div>
+    
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo" aria-label="NDIS Insurance scheme Home">
+                    <div class="logo-icon">+</div>
+                    <span class="logo-text">NDIS Insurance scheme</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+                    ☰
+                </button>
+                
+                <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="accessibility.html" class="active" aria-current="page">Accessibility & Support</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span aria-current="page">Accessibility & Support</span>
+            </div>
+        </nav>
+        
+        <!-- Page Header -->
+        <header class="page-header">
+            <div class="container">
+                <h1>Accessibility and Patient Support</h1>
+                <p class="lead">We are committed to providing healthcare that everyone can access. Our facilities, staff, and services are designed to support people with disabilities and additional needs.</p>
+            </div>
+        </header>
+        
+        <!-- Accessibility Features -->
+        <section class="section" aria-labelledby="features-heading">
+            <div class="container">
+                
+                <!-- Accessibility Overview Image -->
+                <img src="images/11.jpg" alt="Elderly patient using walker being assisted by caring healthcare staff in accessible facility" class="accent-image" loading="lazy" style="max-height: 400px; object-fit: cover; width: 100%;">
+                
+                <!-- Physical Accessibility -->
+                <article style="margin-bottom: 4rem;">
+                    <h2 id="features-heading">Physical Accessibility</h2>
+                    <p class="lead">Our facilities have been designed from the ground up with accessibility in mind. Every area of our hospital is accessible to people with mobility impairments.</p>
+                    
+                    <div class="card-grid-3" style="margin-top: 2rem;">
+                        <div class="card third">
+                            <div class="card-icon special" aria-hidden="true">🚪</div>
+                            <h3>Building Access</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>✓ Step-free entry at all entrances</li>
+                                <li>✓ Automatic doors with wide clearance</li>
+                                <li>✓ Wide corridors (1.8m minimum)</li>
+                                <li>✓ Accessible parking spaces near entrance</li>
+                                <li>✓ Drop-off zones with level access</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card third">
+                            <div class="card-icon special" aria-hidden="true">🚻</div>
+                            <h3>Accessible Facilities</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>✓ Accessible restrooms on every floor</li>
+                                <li>✓ Adult changing facilities available</li>
+                                <li>✓ Accessible examination rooms</li>
+                                <li>✓ Adjustable height examination beds</li>
+                                <li>✓ Hoist and transfer equipment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card third">
+                            <div class="card-icon special" aria-hidden="true">👁️</div>
+                            <h3>Visual Accessibility</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>✓ High contrast signage throughout</li>
+                                <li>✓ Braille and tactile signage</li>
+                                <li>✓ Large print information materials</li>
+                                <li>✓ Tactile ground surface indicators</li>
+                                <li>✓ Good lighting in all areas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Communication Support -->
+             
+                
+                <!-- Sensory Accommodations -->
+                <article style="margin-bottom: 4rem;">
+                    <h2>Sensory Accommodations</h2>
+                    <p class="lead">We understand that hospital environments can be overwhelming for people with sensory sensitivities. We offer accommodations to make your visit more comfortable.</p>
+                    
+                    <div class="card-grid-3" style="margin-top: 2rem;">
+                        <div class="card fourth">
+                            <div class="card-icon special" aria-hidden="true">🔇</div>
+                            <h3>Quiet Spaces</h3>
+                            <p>We have designated quiet spaces available for sensory breaks. These areas feature dimmed lighting, comfortable seating, and minimal background noise.</p>
+                        </div>
+                        
+                        <div class="card fifth">
+                            <div class="card-icon special" aria-hidden="true">💡</div>
+                            <h3>Lighting Options</h3>
+                            <p>Many of our rooms have adjustable lighting. We can dim lights or turn off fluorescent lighting upon request to reduce sensory overload.</p>
+                        </div>
+                        
+                        <div class="card sixth">
+                            <div class="card-icon special" aria-hidden="true">🎧</div>
+                            <h3>Noise Reduction</h3>
+                            <p>Noise-reducing headphones are available, and we can schedule appointments during quieter times of the day if needed.</p>
+                        </div>
+                        
+                        <div class="card seventh">
+                            <div class="card-icon special" aria-hidden="true">🛋️</div>
+                            <h3>Comfort Items</h3>
+                            <p>Weighted blankets, fidget tools, and other comfort items are available to help you feel more at ease during your appointment.</p>
+                        </div>
+                        
+                        <div class="card fourth">
+                            <div class="card-icon special" aria-hidden="true">🌸</div>
+                            <h3>Scent-Free Zones</h3>
+                            <p>We maintain scent-free areas for patients with chemical sensitivities. Our staff uses fragrance-free products in these zones.</p>
+                        </div>
+                        
+                        <div class="card fifth">
+                            <div class="card-icon special" aria-hidden="true">🌡️</div>
+                            <h3>Temperature Control</h3>
+                            <p>Individual temperature controls in rooms allow you to adjust the environment to your comfort level during appointments.</p>
+                        </div>
+                        
+                        <div class="card sixth">
+                            <div class="card-icon special" aria-hidden="true">⏱️</div>
+                            <h3>Extended Time</h3>
+                            <p>We offer extended appointment times with no rush, allowing you to process information and respond at your own pace.</p>
+                        </div>
+                        
+                        <div class="card seventh">
+                            <div class="card-icon special" aria-hidden="true">🚶</div>
+                            <h3>Movement Breaks</h3>
+                            <p>We encourage movement breaks during longer appointments. You can stand, stretch, or walk around as needed.</p>
+                        </div>
+                        
+                        <div class="card fourth">
+                            <div class="card-icon special" aria-hidden="true">📋</div>
+                            <h3>Visual Schedules</h3>
+                            <p>We provide visual schedules and social stories to help you prepare for appointments and know what to expect.</p>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Support Services -->
+                <article style="margin-bottom: 4rem;">
+                    <h2>Support Services</h2>   <article class="section-alt" style="border-radius: 12px; margin-bottom: 4rem;padding-top:1rem;">
+                    <div class="communication">
+                    <h2>Communication Support</h2>
+                    <p class="lead">We offer various communication support services to ensure you can effectively communicate with our healthcare team.</p>
+                    </div>
+                    <div style="margin-top: 2rem;">
+                        <div class="comm-grid">
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">✋</div>
+                                <h4>Auslan Interpreters</h4>
+                                <p>Auslan interpreters are available on request. Please let us know when booking if you need an interpreter, preferably 48 hours in advance.</p>
+                            </div>
+                            
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">📄</div>
+                                <h4>Easy Read Materials</h4>
+                                <p>We provide information in Easy Read format with plain language, visual supports, and clear layouts to help everyone understand.</p>
+                            </div>
+                            
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">💬</div>
+                                <h4>Communication Boards</h4>
+                                <p>We have communication boards and assistive communication devices available for patients who are non-verbal or have speech difficulties.</p>
+                            </div>
+                            
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">🌐</div>
+                                <h4>Multilingual Support</h4>
+                                <p>Our staff includes multilingual healthcare professionals, and we can arrange interpreter services for over 100 languages.</p>
+                            </div>
+                            
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">📱</div>
+                                <h4>Digital Communication</h4>
+                                <p>We offer SMS reminders, email notifications, and video call consultations for patients who prefer digital methods.</p>
+                            </div>
+                            
+                            <div class="comm-card">
+                                <div class="comm-icon" aria-hidden="true">🎧</div>
+                                <h4>Hearing Loop Systems</h4>
+                                <p>Our reception and waiting areas are equipped with hearing loop systems for patients with hearing aids.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Support Services -->
+                <article class="support-services">
+                    <h2>Support Services</h2>
+                    <p class="lead">Beyond physical accommodations, we offer comprehensive support services to help you navigate the healthcare system.</p>
+                    
+                    <div class="callout callout-info" style="margin-bottom: 2rem;">
+                        <p class="callout-title" aria-hidden="true">ℹ️ NDIS Registered Provider</p>
+                        <p>NDIS Insurance scheme is a registered NDIS provider. We can provide therapeutic supports and work with your NDIS plan to maximize your funding for health-related services.</p>
+                    </div>
+                    
+                    <div class="support-grid">
+                        <div class="support-card">
+                            <div class="support-icon">🗺️</div>
+                            <h4>Pre-Visit Orientation</h4>
+                            <p>We offer orientation tours of our facilities before your first appointment so you can familiarize yourself with the environment and reduce anxiety.</p>
+                        </div>
+                        
+                        <div class="support-card">
+                            <div class="support-icon">👥</div>
+                            <h4>Support Persons Welcome</h4>
+                            <p>Support persons, family members, or carers are welcome to attend all appointments with you. There is no limit to the number of support people you can bring.</p>
+                        </div>
+                        
+                        <div class="support-card">
+                            <div class="support-icon">📋</div>
+                            <h4>Care Coordination</h4>
+                            <p>For patients with complex needs, we offer care coordination services to help manage multiple appointments, treatments, and healthcare providers.</p>
+                        </div>
+                        
+                        <div class="support-card">
+                            <div class="support-icon">🏠</div>
+                            <h4>Home Visits</h4>
+                            <p>For patients with significant mobility limitations, we offer home visit services where our healthcare professionals come to you.</p>
+                        </div>
+                    </div>
+                </article>
+                
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="section section-alt" aria-labelledby="faq-heading">
+            <div class="container">
+                <h2 id="faq-heading">Frequently Asked Questions</h2>
+                <p style="margin-bottom: 2rem;">Find answers to common questions about our accessibility services.</p>
+                
+                <div class="accordion" role="region" aria-label="Frequently asked questions">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq1">
+                            Can I bring my support person to appointments?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq1">
+                            <div class="accordion-body">
+                                <p>Yes, absolutely. Support persons, family members, or carers are welcome to attend appointments with you. There is no limit to the number of support people you can bring. We understand that having someone familiar with you can make healthcare visits less stressful, and our staff will work with both you and your support person to ensure effective communication and care.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq2">
+                            Do you offer home visits?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq2">
+                            <div class="accordion-body">
+                                <p>Yes, we offer home visit services for patients with significant mobility limitations or those who find it difficult to attend our facility. These visits are conducted by our qualified healthcare professionals and can include general check-ups, nursing care, therapy services, and more. Please call us to discuss your needs and arrange a home visit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq3">
+                            How do I request an interpreter?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq3">
+                            <div class="accordion-body">
+                                <p>You can request an interpreter when booking your appointment. We recommend providing at least 48 hours notice to ensure we can arrange an appropriate interpreter. We offer Auslan interpreters for deaf patients, as well as interpreters for over 100 spoken languages. Interpreter services are provided at no cost to patients.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq4">
+                            What if I need extra time during appointments?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq4">
+                            <div class="accordion-body">
+                                <p>We offer extended appointment times for patients who require additional support, have complex communication needs, or need extra time to process information. When booking, simply let us know that you need an extended appointment, and we will allocate additional time. There is no extra charge for extended appointments.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq5">
+                            Is the hospital NDIS-registered?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq5">
+                            <div class="accordion-body">
+                                <p>Yes, NDIS Insurance scheme is a registered NDIS provider. We can provide therapeutic supports and other health-related services through your NDIS plan. Our staff can also assist with support coordination and help you understand how to use your NDIS funding for healthcare services. Contact our NDIS coordinator for more information.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq6">
+                            Can I visit the hospital before my appointment?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq6">
+                            <div class="accordion-body">
+                                <p>Yes, we encourage pre-visit orientation tours for patients who may feel anxious about visiting a new healthcare facility. These tours allow you to familiarize yourself with the layout, meet some staff, and see the facilities before your actual appointment. To arrange a tour, please contact our patient support team.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- Contact CTA -->
+        <section class="section section-purple">
+            <div class="container" style="text-align: center;">
+                <h2>Need More Information?</h2>
+                <p style="max-width: 600px; margin: 0 auto 2rem;">Our accessibility team is here to answer your questions and help you plan your visit. Don't hesitate to reach out.</p>
+                <a href="contact.html" class="btn btn-white">Contact Our Accessibility Team</a>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="display: inline-flex; margin-bottom: 1rem;">
+                        <div class="logo-icon">+</div>
+                        <span class="logo-text">NDIS Insurance scheme</span>
+                    </a>
+                    <p>Providing accessible, inclusive healthcare for everyone.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                        <li><a href="accessibility.html">Accessibility</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="accessibility.html">Accessibility Info</a></li>
+                        <li><a href="#">Patient Resources</a></li>
+                        <li><a href="#">NDIS Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:180032482273">1800 NDIS CARE</a></li>
+                        <li><a href="mailto:access@dcitmedical.org">access@dcitmedical.org</a></li>
+                        <li>123 Care Street, Accessible City</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 NDIS Insurance scheme. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <button class="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

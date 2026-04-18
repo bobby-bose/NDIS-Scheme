@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment at NDIS Insurance scheme. Schedule your visit with our medical team and let us know your accessibility needs.">
+    <title>Book an Appointment - NDIS Insurance scheme</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Internal Styles -->
+    <style>
+/* CSS Variables */
+:root {
+    --primary-purple: #6B2C91; --primary-purple-dark: #4A1F6A; --primary-purple-light: #E8D5F2;
+    --secondary-teal: #00A4B5; --secondary-teal-dark: #007A8A; --secondary-teal-light: #B8E5EA;
+    --accent-orange: #F57C00; --accent-orange-light: #FFF3E0;
+    --white: #FFFFFF; --off-white: #F5F5F5; --light-gray: #E0E0E0; --medium-gray: #757575; --dark-gray: #333333; --black: #000000;
+    --error-red: #D32F2F; --success-green: #388E3C;
+    --font-heading: 'Montserrat', Arial, sans-serif; --font-body: 'Open Sans', Arial, sans-serif;
+    --space-xs: 4px; --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px;
+    --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-xl: 28px;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.08); --shadow-md: 0 4px 12px rgba(0,0,0,0.1); --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+    --transition-fast: 200ms ease; --transition-medium: 300ms ease-in-out;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 20px; scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-size: 20px; line-height: 1.6; color: var(--dark-gray); background-color: var(--white); }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary-purple); color: var(--white); padding: 8px 16px; text-decoration: none; z-index: 10000; font-weight: 600; border-radius: 0 0 var(--radius-md) 0; }
+.skip-link:focus { top: 0; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 600; line-height: 1.3; color: var(--black); margin-bottom: var(--space-md); }
+p { margin-bottom: var(--space-md); }
+.lead { font-size: 18px; color: #555; margin-bottom: var(--space-xl); }
+a { color: var(--primary-purple); text-decoration: underline; transition: color var(--transition-fast); }
+a:hover { color: var(--primary-purple-dark); }
+a:focus { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+.container { max-width: 1600px; margin: 0 auto; padding: 0 var(--space-lg); }
+.section { padding: var(--space-2xl) 0; }
+.top-bar { background-color: var(--dark-gray); color: var(--white); padding: var(--space-sm) 0; font-size: 14px; }
+.main-header { background-color: var(--white); box-shadow: var(--shadow-sm); position: sticky; top: 0; z-index: 1000; }
+.header-content { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+.logo { display: flex; align-items: center; gap: var(--space-md); text-decoration: none; }
+.logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 24px; font-weight: bold; }
+.logo-text { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--primary-purple); text-decoration: none; }
+.main-nav ul { display: flex; list-style: none; gap: var(--space-xl); }
+.main-nav a { text-decoration: none; color: var(--dark-gray); font-weight: 600; font-size: 15px; padding: var(--space-sm) 0; position: relative; }
+.main-nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background-color: var(--primary-purple); transition: width var(--transition-fast); }
+.main-nav a:hover, .main-nav a.active { color: var(--primary-purple); }
+.main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: var(--space-sm); font-size: 24px; color: var(--primary-purple); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm); padding: 14px 28px; font-family: var(--font-body); font-size: 16px; font-weight: 600; text-decoration: none; border-radius: var(--radius-lg); border: none; cursor: pointer; transition: all var(--transition-fast); }
+.btn-primary { background-color: var(--primary-purple); color: var(--white); }
+.btn-primary:hover { background-color: var(--primary-purple-dark); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn-secondary { background-color: transparent; color: var(--primary-purple); border: 2px solid var(--primary-purple); }
+.btn-secondary:hover { background-color: var(--primary-purple); color: var(--white); }
+.btn-white { background-color: var(--white); color: var(--primary-purple); }
+.btn-white:hover { background-color: var(--off-white); transform: translateY(-2px); }
+.btn-cancel { background: none; color: var(--error-red) !important; border: 2px solid var(--error-red); text-decoration: none; }
+.btn-cancel:hover { background: var(--error-red); color: var(--white) !important; border-color: var(--error-red); }
+
+/* Page Header */
+.page-header { background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-purple-dark) 100%); color: var(--white); padding: var(--space-3xl) 0; }
+.page-header h1 { color: var(--white); margin-bottom: var(--space-sm); }
+.page-header .lead { color: rgba(255,255,255,0.9); margin-bottom: 0; }
+
+/* Breadcrumb */
+.breadcrumb { background-color: var(--off-white); padding: var(--space-md) 0; font-size: 14px; }
+.breadcrumb a { color: var(--medium-gray); text-decoration: none; }
+.breadcrumb a:hover { color: var(--primary-purple); text-decoration: underline; }
+.breadcrumb span { color: var(--dark-gray); font-weight: 600; }
+
+/* Form Styles */
+.form-glassmorphic { background: linear-gradient(135deg, rgba(240,240,240,0.95) 0%, rgba(250,250,250,0.95) 50%, rgba(245,245,245,0.95) 100%); backdrop-filter: blur(20px); border: 2px solid rgba(255,255,255,0.8); border-radius: var(--radius-xl); margin: var(--space-xl) 0; box-shadow: 0 8px 32px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.6); position: relative; overflow: hidden; }
+.form-glassmorphic::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.1) 50%, rgba(200,200,200,0.1) 100%); pointer-events: none; border-radius: var(--radius-xl); }
+.form-section {  position: relative; z-index: 1; margin: 2vh;}
+.form-section-title { font-size: 20px; color: var(--primary-purple); margin-bottom: var(--space-lg); padding-bottom: var(--space-sm); border-bottom: 2px solid var(--primary-purple-light); }
+.form-grid { display: grid; }
+.form-group.full-width { grid-column: 1 / -1; }
+label { display: block; font-weight: 600; font-size: 14px; margin-bottom: var(--space-sm); color: var(--dark-gray); }
+label .required { color: var(--error-red); margin-left: 4px; }
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea { width: 100%; padding: 14px 18px; background: rgba(255,255,255,0.8); border: 2px solid rgba(200,200,200,0.5); border-radius: var(--radius-md); font-family: var(--font-body); font-size: 16px; transition: all var(--transition-fast); }
+.form-glassmorphic input, .form-glassmorphic select, .form-glassmorphic textarea { background: rgba(255,255,255,0.9); border: 2px solid rgba(180,180,180,0.4); box-shadow: inset 0 2px 4px rgba(0,0,0,0.05), 0 1px 0 rgba(255,255,255,0.8); }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--primary-purple); box-shadow: 0 0 0 3px var(--primary-purple-light); }
+.help-text { font-size: 14px; color: var(--medium-gray); margin-top: var(--space-xs); }
+fieldset { border: none; padding: 0; margin: 0; }
+fieldset legend { font-weight: 600; font-size: 14px; color: var(--dark-gray); margin-bottom: var(--space-md); display: block; }
+
+/* Radio Buttons */
+.radio-group { display: flex; flex-direction: column; gap: var(--space-md); }
+.radio-item { display: flex; align-items: center; justify-content: space-between; padding: var(--space-lg) var(--space-xl); background: rgba(255,255,255,0.9); border: 2px solid rgba(200,200,200,0.4); border-radius: var(--radius-md); cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); position: relative; overflow: hidden; }
+.radio-item:hover { border-color: var(--primary-purple-light); transform: translateX(4px); box-shadow: 0 4px 12px rgba(107,44,145,0.1); }
+.radio-item::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: linear-gradient(180deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); transition: width 0.3s ease; }
+.radio-item:has(input:checked)::before { width: 4px; }
+.radio-item:has(input:checked) { border-color: var(--primary-purple); background: linear-gradient(135deg, rgba(107,44,145,0.05) 0%, rgba(0,150,136,0.05) 100%); box-shadow: 0 4px 16px rgba(107,44,145,0.15); transform: scale(1.02); }
+.radio-item input { width: 24px; height: 24px; accent-color: var(--primary-purple); cursor: pointer; order: 2; margin: 0; flex-shrink: 0; }
+.radio-item input[type="radio"] { appearance: none; -webkit-appearance: none; border: 2px solid rgba(150,150,150,0.5); border-radius: 50%; background: white; position: relative; }
+.radio-item input[type="radio"]:checked { border-color: var(--primary-purple); border-width: 6px; }
+
+/* Checkboxes */
+.checkbox-group { display: flex; flex-direction: column; gap: var(--space-md); }
+.checkbox-group.horizontal { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); }
+.checkbox-item { display: flex; align-items: center; justify-content: space-between; padding: var(--space-md) var(--space-lg); background: rgba(255,255,255,0.9); border: 2px solid rgba(200,200,200,0.4); border-radius: var(--radius-md); cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); position: relative; overflow: hidden; }
+.checkbox-item:hover { border-color: var(--primary-purple-light); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(107,44,145,0.1); }
+.checkbox-item::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: linear-gradient(180deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); transition: width 0.3s ease; }
+.checkbox-item:has(input:checked)::before { width: 4px; }
+.checkbox-item:has(input:checked) { border-color: var(--primary-purple); background: linear-gradient(135deg, rgba(107,44,145,0.05) 0%, rgba(0,150,136,0.05) 100%); box-shadow: 0 4px 16px rgba(107,44,145,0.15); transform: scale(1.02); }
+.checkbox-item input { width: 22px; height: 22px; accent-color: var(--primary-purple); cursor: pointer; order: 2; margin: 0; flex-shrink: 0; }
+.checkbox-item input[type="checkbox"] { appearance: none; -webkit-appearance: none; border: 2px solid rgba(150,150,150,0.5); border-radius: 6px; background: white; position: relative; }
+.checkbox-item input[type="checkbox"]:checked { border-color: var(--primary-purple); background: var(--primary-purple); }
+.checkbox-item input[type="checkbox"]:checked::after { content: '✓'; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: white; font-size: 14px; font-weight: bold; }
+
+/* Form Actions */
+.form-actions { display: flex; gap: var(--space-md); margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: 1px solid var(--light-gray); padding-left: 5px; padding-right: 5px; }
+.form-actions .btn, .form-actions a.btn { flex: 1; text-align: center; justify-content: center; }
+
+/* Callout */
+.callout { padding: var(--space-lg); margin: var(--space-xl) 0; position: relative; padding-left: calc(var(--space-lg) + 4px); }
+.callout::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; border-radius: var(--radius-lg) 0 0 var(--radius-lg); }
+.callout-info { background-color: var(--primary-purple-light); }
+.callout-info::before { background-color: var(--primary-purple); }
+.callout-title { font-weight: 600; margin-bottom: var(--space-sm); }
+
+/* Footer */
+.main-footer { background-color: var(--dark-gray); color: var(--white); padding-top: var(--space-3xl); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: var(--space-2xl); padding-bottom: var(--space-3xl); }
+.footer-brand .logo-text { color: var(--white); }
+.footer-brand p { color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: var(--space-lg); }
+.social-links { display: flex; gap: var(--space-md); }
+.social-links a { width: 40px; height: 40px; background-color: rgba(255,255,255,0.1); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none; transition: background-color var(--transition-fast); }
+.social-links a:hover { background-color: var(--primary-purple); }
+.footer-column h4 { color: var(--white); font-size: 16px; margin-bottom: var(--space-lg); }
+.footer-column ul { list-style: none; }
+.footer-column li { margin-bottom: var(--space-sm); }
+.footer-column a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 14px; transition: color var(--transition-fast); }
+.footer-column a:hover { color: var(--white); text-decoration: underline; }
+.footer-bottom { background-color: #222; padding: var(--space-lg) 0; text-align: center; }
+.footer-bottom p { color: rgba(255,255,255,0.6); font-size: 14px; margin: 0; }
+
+/* Back to Top */
+.back-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background-color: var(--primary-purple); color: var(--white); border: none; border-radius: var(--radius-lg); cursor: pointer; font-size: 20px; opacity: 0; visibility: hidden; transition: all var(--transition-fast); z-index: 999; }
+.back-to-top.visible { opacity: 1; visibility: visible; }
+.back-to-top:hover { background-color: var(--primary-purple-dark); transform: translateY(-4px); }
+
+/* Responsive */
+@media (max-width: 991px) {
+    .menu-toggle { display: block; }
+    .main-nav { position: fixed; top: 80px; left: 0; width: 100%; background-color: var(--white); box-shadow: var(--shadow-md); padding: var(--space-lg); transform: translateY(-100%); opacity: 0; visibility: hidden; transition: all var(--transition-medium); }
+    .main-nav.active { transform: translateY(0); opacity: 1; visibility: visible; }
+    .main-nav ul { flex-direction: column; gap: var(--space-md); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .form-actions { flex-direction: column; }
+    .form-actions .btn, .form-actions a.btn { width: 100%; flex: none; }
+    h1 { font-size: 28px; } h2 { font-size: 24px; }
+}
+@media (max-width: 576px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .section { padding: var(--space-md) 0; }
+}
+:focus-visible { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+</style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Healthcare for everyone. Accessibility is our priority.</span>
+        </div>
+    </div>
+    
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo" aria-label="NDIS Insurance scheme Home">
+                    <div class="logo-icon">+</div>
+                    <span class="logo-text">NDIS Insurance scheme</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+                    ☰
+                </button>
+                
+                <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="accessibility.html">Accessibility & Support</a></li>
+                        <li><a href="booking.html" class="active" aria-current="page">Book Appointment</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span aria-current="page">Book Appointment</span>
+            </div>
+        </nav>
+        
+        <!-- Page Header -->
+        <header class="page-header">
+            <div class="container">
+                <h1>Book an Appointment</h1>
+                <p class="lead">Schedule your visit with our medical team. If you have specific accessibility needs, please let us know so we can prepare accordingly.</p>
+            </div>
+        </header>
+        
+        <!-- Booking Form -->
+        <section class="section" aria-labelledby="form-heading">
+            <div class="container">
+                
+                <!-- Booking Welcome Image -->
+                <img src="images/16.jpg" alt="Caring nurse providing support to elderly patient during consultation" class="accent-image" loading="lazy" style="max-height: 350px; object-fit: cover; width: 100%; margin-bottom: 2rem; border-radius: var(--radius-lg);">
+                
+                <form action="#" method="POST" aria-labelledby="form-heading" style="margin:4vh;" class="form-glassmorphic">
+                    <h2 id="form-heading" class="visually-hidden">Appointment Booking Form</h2>
+                    
+                    <!-- Personal Information -->
+                    <div class="mb-4" style="margin:4vh;">
+                        <h4 class="fw-bold mb-3">Personal Information</h4>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="firstName" name="firstName" required aria-required="true" placeholder="Enter your first name">
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="lastName" name="lastName" required aria-required="true" placeholder="Enter your last name">
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="dob" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                                <input type="date" class="form-control" id="dob" name="dob" required aria-required="true">
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="phone" name="phone" required aria-required="true" placeholder="e.g., 0412 345 678">
+                                <div class="form-text">We'll use this to confirm your appointment.</div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="your.email@example.com">
+                                <div class="form-text">Optional. Used for appointment reminders.</div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="medicare" class="form-label">Medicare Number</label>
+                                <input type="text" class="form-control" id="medicare" name="medicare" placeholder="Enter your Medicare number">
+                                <div class="form-text">If you don't have Medicare, leave this blank.</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Appointment Details -->
+                    <div class="mb-4" style="margin:4vh;">
+                        <h4 class="fw-bold mb-3">Appointment Details</h4>
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <label for="serviceType" class="form-label">Type of Service <span class="text-danger">*</span></label>
+                                <select class="form-select" id="serviceType" name="serviceType" required aria-required="true">
+                                    <option value="">Select a service</option>
+                                    <option value="general">General Check-up</option>
+                                    <option value="specialist">Specialist Consultation</option>
+                                    <option value="followup">Follow-up Appointment</option>
+                                    <option value="vaccination">Vaccination</option>
+                                    <option value="therapy">Therapy Session</option>
+                                    <option value="disability">Disability Support Consultation</option>
+                                    <option value="mental">Mental Health Appointment</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="preferredDate" class="form-label">Preferred Date <span class="text-danger">*</span></label>
+                                <input type="date" class="form-control" id="preferredDate" name="preferredDate" required aria-required="true">
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="preferredTime" class="form-label">Preferred Time <span class="text-danger">*</span></label>
+                                <select class="form-select" id="preferredTime" name="preferredTime" required aria-required="true">
+                                    <option value="">Select a time</option>
+                                    <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
+                                    <option value="afternoon">Afternoon (12:00 PM - 5:00 PM)</option>
+                                    <option value="evening">Evening (5:00 PM - 8:00 PM)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="col-12">
+                                <fieldset>
+                                    <legend class="form-label">Is this your first visit to NDIS Insurance scheme?</legend>
+                                    <div class="d-flex gap-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="firstVisit" id="firstVisitYes" value="yes" required>
+                                            <label class="form-check-label" for="firstVisitYes">
+                                                Yes, this is my first visit
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="firstVisit" id="firstVisitNo" value="no" required>
+                                            <label class="form-check-label" for="firstVisitNo">
+                                                No, I have visited before
+                                            </label>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </div>
+                    
+                 
+                    <div class="container my-5">
+                        
+  <div class="card shadow-sm border-0">
+    <div class="card-body">
+
+      <h4 class="fw-bold mb-3">Accessibility Requirements</h4>
+      <p class="text-muted mt-5 mb-4">
+        Let us know your needs so we can prepare a comfortable experience.
+      </p>
+
+      <!-- Checkboxes -->
+      <div class="mb-4">
+        <label class="form-label fw-semibold d-block mb-2">
+          Select applicable options
+        </label>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="wheelchair" id="wheelchair">
+              <label class="form-check-label" for="wheelchair">Wheelchair access</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="interpreter" id="interpreter">
+              <label class="form-check-label" for="interpreter">Interpreter required</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="extended" id="extended">
+              <label class="form-check-label" for="extended">Extended time</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="sensory" id="sensory">
+              <label class="form-check-label" for="sensory">Low sensory environment</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="easyread" id="easyread">
+              <label class="form-check-label" for="easyread">Easy read materials</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="support" id="support">
+              <label class="form-check-label" for="support">Support person</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="orientation" id="orientation">
+              <label class="form-check-label" for="orientation">Orientation tour</label>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="other" id="other">
+              <label class="form-check-label" for="other">Other</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interpreter -->
+      <div class="mb-4">
+        <label for="interpreterLanguage" class="form-label fw-semibold">
+          Interpreter language
+        </label>
+        <input type="text" class="form-control form-control-lg" id="interpreterLanguage" placeholder="e.g., Arabic, Hindi">
+      </div>
+
+      <!-- Additional Notes -->
+      <div class="mb-4">
+        <label for="additionalNeeds" class="form-label fw-semibold">
+          Additional notes
+        </label>
+        <textarea class="form-control" id="additionalNeeds" rows="4" placeholder="Describe any specific requirements..."></textarea>
+      </div>
+
+      <!-- Submit -->
+      <div class="d-grid">
+        <button class="btn btn-primary btn-lg">Submit</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+                    <!-- Communication Preferences -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Communication Preferences</h3>
+                        
+                        <fieldset>
+                            <legend style="font-weight: 600; font-size: 14px; margin-bottom: 1rem;">How would you like to receive appointment reminders?</legend>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="reminders" value="sms" checked>
+                                    SMS text message
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="reminders" value="email">
+                                    Email
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="reminders" value="phone">
+                                    Phone call
+                                </label>
+                            </div>
+                        </fieldset>
+                        
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="preferredContact">Preferred contact method for follow-up</label>
+                            <select id="preferredContact" name="preferredContact">
+                                <option value="phone">Phone call</option>
+                                <option value="sms">SMS</option>
+                                <option value="email">Email</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Help Text -->
+                    <div class="alert alert-info" role="alert">
+                        <h5 class="alert-heading"><i class="fas fa-info-circle"></i> What happens next?</h5>
+                        <p class="mb-0">After submitting, our team will contact you within 24 hours to confirm your appointment. If you need immediate assistance, please call us at <a href="tel:180032482273">1800 NDIS CARE</a>.</p>
+                    </div>
+                    
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Submit Booking Request</button>
+                        <button type="button" class="btn btn-secondary" onclick="alert('Your form data has been saved for later.')"><i class="fas fa-save"></i> Save for Later</button>
+                        <a href="index.html" class="btn btn-cancel"><i class="fas fa-times"></i> Cancel</a>
+                    </div>
+     </div>               
+                </form>
+            </div>
+        </section>
+        
+        <!-- Help Section -->
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="text-center mb-4">Need Help Booking?</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="card h-100 border-0 shadow-sm text-center">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">📞</div>
+                             
+                                <p class="card-text">Having trouble with the online form? Call us to book over the phone.</p>
+                                <a href="tel:180032482273" class="btn btn-outline-primary btn-sm mt-3">1800 NDIS CARE</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <article class="card h-100 border-0 shadow-sm text-center">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">♿</div>
+                               
+                                <p class="card-text">Need help or have accessibility questions? Contact our support team.</p>
+                                <a href="contact.html" class="btn btn-outline-primary btn-sm mt-3">Contact Support</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <article class="card h-100 border-0 shadow-sm text-center">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">🗺️</div>
+                              
+                                <p class="card-text">Request a pre-visit orientation tour to familiarize yourself with our facility.</p>
+                                <a href="accessibility.html" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="display: inline-flex; margin-bottom: 1rem;">
+                        <div class="logo-icon">+</div>
+                        <span class="logo-text">NDIS Insurance scheme</span>
+                    </a>
+                    <p>Providing accessible, inclusive healthcare for everyone.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                        <li><a href="accessibility.html">Accessibility</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="accessibility.html">Accessibility Info</a></li>
+                        <li><a href="#">Patient Resources</a></li>
+                        <li><a href="#">NDIS Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:180032482273">1800 NDIS CARE</a></li>
+                        <li><a href="mailto:bookings@dcitmedical.org">bookings@dcitmedical.org</a></li>
+                        <li>123 Care Street, Accessible City</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 NDIS Insurance scheme. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <button class="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

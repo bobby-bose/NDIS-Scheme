@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NDIS Insurance scheme provides comprehensive healthcare services with specialized support for people with disabilities and their families.">
+    <meta name="keywords" content="hospital, healthcare, disability support, medical center, accessible healthcare">
+    <title>NDIS Insurance scheme - Care for Everyone, Support for All</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Internal Styles -->
+    <style>
+/* CSS Variables */
+:root {
+    --primary-purple: #6B2C91;
+    --primary-purple-dark: #4A1F6A;
+    --primary-purple-light: #E8D5F2;
+    --secondary-teal: #00A4B5;
+    --secondary-teal-dark: #007A8A;
+    --secondary-teal-light: #B8E5EA;
+    --accent-orange: #F57C00;
+    --accent-orange-light: #FFF3E0;
+    --white: #FFFFFF;
+    --off-white: #F5F5F5;
+    --light-gray: #E0E0E0;
+    --medium-gray: #757575;
+    --dark-gray: #333333;
+    --black: #000000;
+    --error-red: #D32F2F;
+    --success-green: #388E3C;
+    --font-heading: 'Montserrat', Arial, sans-serif;
+    --font-body: 'Open Sans', Arial, sans-serif;
+    --space-xs: 4px; --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px; --space-4xl: 80px;
+    --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-xl: 28px;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.08); --shadow-md: 0 4px 12px rgba(0,0,0,0.1); --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+    --transition-fast: 200ms ease; --transition-medium: 300ms ease-in-out;
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 20px; scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-size: 20px; line-height: 1.6; color: var(--dark-gray); background-color: var(--white); }
+
+/* Skip Link */
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary-purple); color: var(--white); padding: 8px 16px; text-decoration: none; z-index: 10000; font-weight: 600; border-radius: 0 0 var(--radius-md) 0; }
+.skip-link:focus { top: 0; }
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 600; line-height: 1.3; color: var(--black); margin-bottom: var(--space-md); }
+p { margin-bottom: var(--space-md); }
+.lead { font-size: 18px; color: #555; margin-bottom: var(--space-xl); }
+a { color: var(--primary-purple); text-decoration: underline; transition: color var(--transition-fast); }
+a:hover { color: var(--primary-purple-dark); }
+a:focus { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+.our-impact { font-weight: 900; font-size: 8vh; }
+
+/* Layout */
+.container { max-width: 1600px; margin: 0 auto; padding: 0 var(--space-lg); }
+.section { padding: var(--space-2xl) 0; }
+.section-alt { background-color: var(--off-white); }
+.section-purple { background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-purple-dark) 100%); color: var(--white); }
+.section-purple h1, .section-purple h2, .section-purple h3 { color: var(--white); }
+
+/* Top Bar */
+.top-bar { background-color: var(--dark-gray); color: var(--white); padding: var(--space-sm) 0; font-size: 14px; }
+
+/* Header */
+.main-header { background-color: var(--white); box-shadow: var(--shadow-sm); position: sticky; top: 0; z-index: 1000; }
+.header-content { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+.logo { display: flex; align-items: center; gap: var(--space-md); text-decoration: none; }
+.logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 24px; font-weight: bold; }
+.logo-text { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--primary-purple); text-decoration: none; }
+
+/* Navigation */
+.main-nav ul { display: flex; list-style: none; gap: var(--space-xl); }
+.main-nav a { text-decoration: none; color: var(--dark-gray); font-weight: 600; font-size: 15px; padding: var(--space-sm) 0; position: relative; }
+.main-nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background-color: var(--primary-purple); transition: width var(--transition-fast); }
+.main-nav a:hover, .main-nav a.active { color: var(--primary-purple); }
+.main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
+
+/* Mobile Menu */
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: var(--space-sm); flex-direction: column; align-items: center; gap: 4px; }
+.hamburger-lines { display: flex; flex-direction: column; gap: 5px; width: 28px; }
+.hamburger-line { display: block; width: 100%; height: 3px; background: linear-gradient(90deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); border-radius: 2px; transition: all 0.3s ease; }
+.menu-text { font-size: 12px; font-weight: 600; color: var(--medium-gray); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+.menu-toggle.active .hamburger-line:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.menu-toggle.active .hamburger-line:nth-child(2) { opacity: 0; }
+.menu-toggle.active .hamburger-line:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, rgba(107,44,145,0.95) 0%, rgba(74,31,106,0.95) 100%), url('../images/177.jpg'); background-size: cover; background-position: center; background-attachment: fixed; color: var(--white); padding: var(--space-4xl) 0; position: relative; overflow: hidden; min-height: 600px; display: flex; align-items: center; }
+.hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 60%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%); pointer-events: none; }
+.hero-content { position: relative; z-index: 1; max-width: 600px; }
+.hero h1 { color: var(--white); font-size: 42px; margin-bottom: var(--space-lg); animation: fadeInUp 0.6s ease; }
+.hero p { font-size: 18px; margin-bottom: var(--space-xl); opacity: 0.95; animation: fadeInUp 0.6s ease 0.1s both; }
+.hero-buttons { display: flex; gap: var(--space-md); animation: fadeInUp 0.6s ease 0.2s both; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm); padding: 14px 28px; font-family: var(--font-body); font-size: 16px; font-weight: 600; text-decoration: none; border-radius: var(--radius-lg); border: none; cursor: pointer; transition: all var(--transition-fast); }
+.btn:focus { outline: 2px solid var(--white); outline-offset: 2px; }
+.btn-primary { background-color: var(--primary-purple); color: var(--white); }
+.btn-primary:hover { background-color: var(--primary-purple-dark); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn-secondary { background-color: transparent; color: var(--primary-purple); border: 2px solid var(--primary-purple); }
+.btn-secondary:hover { background-color: var(--primary-purple); color: var(--white); }
+.btn-cta { background-color: var(--secondary-teal); color: var(--white); box-shadow: 0 4px 12px rgba(0,164,181,0.3); }
+.btn-cta:hover { background-color: var(--secondary-teal-dark); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,164,181,0.4); }
+.btn-white { background-color: var(--white); color: var(--primary-purple); }
+.btn-white:hover { background-color: var(--off-white); transform: translateY(-2px); }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); }
+.card { background-color: var(--white); border: none; border-radius: var(--radius-xl); transition: all var(--transition-fast); position: relative; overflow: hidden; box-shadow: var(--shadow-md); padding: 5px; margin-top: 8%; text-align: center; justify-content: center; align-items: center; }
+.card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 60px; background: linear-gradient(90deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.card-icon { width: 56px; height: 56px; background-color: var(--primary-purple-light); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 24px; margin: 0 auto var(--space-lg); color: var(--primary-purple); }
+.card h3 { position: absolute; top: 0; left: 0; width: 100%; justify-content: center; display: flex; align-items: center; padding: 0 var(--space-xl); font-size: 20px; z-index: 2; margin: 0; }
+.second h3, .third h3, .fourth h3, .fifth h3, .sixth h3, .seventh h3 { color: white; font-weight: 900; }
+.third h3 { height: 60px; }
+.communication { margin-left: 5%; margin-right: 5%; text-align: center; justify-content: center; align-items: center; }
+.fourth, .fifth, .sixth, .seventh { position: relative; overflow: hidden; padding-top: calc(60px + var(--space-lg)) !important; }
+.card p { color: var(--medium-gray); margin-bottom: var(--space-lg); }
+.card-body { overflow: visible; padding-top: 40px; }
+.card-title { color: white !important; font-weight: 700 !important; }
+.card-link { display: inline-flex; align-items: center; gap: var(--space-sm); font-weight: 600; text-decoration: none; }
+.card-link::after { content: '→'; transition: transform var(--transition-fast); }
+.card-link:hover::after { transform: translateX(4px); }
+
+/* Quick Links */
+.quick-links { background-color: var(--off-white); padding: var(--space-2xl) 0; margin-top: calc(var(--space-3xl) * -1); position: relative; z-index: 10; }
+.quick-links .card { text-align: center; padding-top: calc(30px + var(--space-md)); }
+.quick-links .card h3 { justify-content: center; }
+.quick-links .card-icon { margin: 0 auto var(--space-lg); }
+
+/* Stats */
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-xl); text-align: center; }
+.stat-item h3 { font-size: 48px; font-weight: 700; color: var(--primary-purple); margin-bottom: var(--space-sm); }
+.section-purple .stat-item h3 { color: var(--white); }
+.stat-item p { font-size: 16px; color: var(--medium-gray); }
+.section-purple .stat-item p { color: rgba(255,255,255,0.9); }
+
+/* Feature Section */
+.feature-section { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center; }
+.feature-image { border-radius: var(--radius-xl); min-height: 400px; display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: var(--shadow-lg); }
+.feature-image img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-xl); }
+.feature-content h2 { position: relative; padding-bottom: var(--space-md); }
+.feature-content h2::after { content: ''; position: absolute; bottom: 0; left: 0; width: 60px; height: 4px; background: linear-gradient(90deg, var(--primary-purple) 0%, var(--secondary-teal) 100%); border-radius: 2px; }
+
+/* Footer */
+.main-footer { background-color: var(--dark-gray); color: var(--white); padding-top: var(--space-3xl); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: var(--space-2xl); padding-bottom: var(--space-3xl); }
+.footer-brand .logo-text { color: var(--white); margin-bottom: var(--space-md); }
+.footer-brand p { color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: var(--space-lg); }
+.social-links { display: flex; gap: var(--space-md); }
+.social-links a { width: 40px; height: 40px; background-color: rgba(255,255,255,0.1); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none; transition: background-color var(--transition-fast); }
+.social-links a:hover { background-color: var(--primary-purple); }
+.footer-column h4 { color: var(--white); font-size: 16px; margin-bottom: var(--space-lg); }
+.footer-column ul { list-style: none; }
+.footer-column li { margin-bottom: var(--space-sm); }
+.footer-column a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 14px; transition: color var(--transition-fast); }
+.footer-column a:hover { color: var(--white); text-decoration: underline; }
+.footer-bottom { background-color: #222; padding: var(--space-lg) 0; text-align: center; }
+.footer-bottom p { color: rgba(255,255,255,0.6); font-size: 14px; margin: 0; }
+
+/* Back to Top */
+.back-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background-color: var(--primary-purple); color: var(--white); border: none; border-radius: var(--radius-lg); cursor: pointer; font-size: 20px; opacity: 0; visibility: hidden; transition: all var(--transition-fast); z-index: 999; }
+.back-to-top.visible { opacity: 1; visibility: visible; }
+.back-to-top:hover { background-color: var(--primary-purple-dark); transform: translateY(-4px); }
+
+/* Images */
+img { max-width: 100%; height: auto; display: block; }
+
+/* Responsive */
+@media (max-width: 991px) {
+    .menu-toggle { display: flex; }
+    .main-nav { position: fixed; top: 80px; left: 0; width: 100%; background-color: var(--white); box-shadow: var(--shadow-md); padding: var(--space-lg); transform: translateY(-100%); opacity: 0; visibility: hidden; transition: all var(--transition-medium); }
+    .main-nav.active { transform: translateY(0); opacity: 1; visibility: visible; }
+    .main-nav ul { flex-direction: column; gap: var(--space-md); }
+    .feature-section { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    h1 { font-size: 28px; } h2 { font-size: 24px; }
+    .hero h1 { font-size: 32px; }
+    .hero-buttons { flex-direction: column; }
+}
+@media (max-width: 576px) {
+    .card-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .section { padding: var(--space-md) 0; }
+    .hero { background-attachment: scroll; min-height: 500px; }
+    .feature-image { min-height: 250px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    html { scroll-behavior: auto; }
+}
+:focus-visible { outline: 2px solid var(--primary-purple); outline-offset: 2px; }
+
+/* Testimonial Section */
+.testimonial-section {
+    padding: var(--space-3xl) 0;
+    background-color: var(--off-white);
+}
+
+/* Testimonial Slider Styles */
+.testimonial-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+    position: relative;
+}
+
+.testimonial-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 20px !important;
+    width: max-content !important;
+    will-change: transform;
+}
+
+.testimonial-card {
+    width: 350px;
+    flex-shrink: 0;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-purple-light);
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.testimonial-card p {
+    font-size: 14px;
+    color: var(--medium-gray);
+    line-height: 1.6;
+    margin-bottom: 15px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    overflow: hidden;
+    max-height: 4.8em;
+}
+
+.testimonial-card h6 {
+    color: var(--primary-purple);
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0;
+}
+
+@-webkit-keyframes scrollTestimonials {
+    0% { -webkit-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); }
+    100% { -webkit-transform: translate3d(-50%, 0, 0); transform: translate3d(-50%, 0, 0); }
+}
+
+@-moz-keyframes scrollTestimonials {
+    0% { -moz-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); }
+    100% { -moz-transform: translate3d(-50%, 0, 0); transform: translate3d(-50%, 0, 0); }
+}
+
+@-ms-keyframes scrollTestimonials {
+    0% { -ms-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); }
+    100% { -ms-transform: translate3d(-50%, 0, 0); transform: translate3d(-50%, 0, 0); }
+}
+
+@-o-keyframes scrollTestimonials {
+    0% { -o-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); }
+    100% { -o-transform: translate3d(-50%, 0, 0); transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes scrollTestimonials {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonial-card {
+        width: 300px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonial-card {
+        width: 280px;
+        margin: 0 10px;
+    }
+}
+</style>
+</head>
+<body>
+    <!-- Skip to Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Healthcare for everyone. Accessibility is our priority.</span>
+        </div>
+    </div>
+    
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo" aria-label="NDIS Insurance scheme Home">
+                    <div class="logo-icon">+</div>
+                    <span class="logo-text">NDIS Insurance scheme</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+                    <span class="hamburger-lines">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </span>
+                    <span class="menu-text">Menu</span>
+                </button>
+                
+                <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="accessibility.html">Accessibility & Support</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-title">Care for Everyone, Support for All</h1>
+                    <p>NDIS Insurance scheme provides comprehensive healthcare services with specialized support for people with disabilities and their families.</p>
+                    <div class="hero-buttons">
+                        <a href="booking.html" class="btn btn-cta">Book an Appointment</a>
+                        <a href="services.html" class="btn btn-white">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Quick Links Section -->
+        <section class="quick-links" aria-labelledby="quick-links-title">
+            <div class="container">
+                <h2 id="quick-links-title" class="text-center mb-4">Quick Access</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card h-100 border-0 shadow-sm text-center second">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">📅</div>
+                                <h3 class="card-title h5">Book Appointment</h3>
+                                <p class="card-text">Schedule your visit with our specialists quickly and easily online.</p>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm">Book now</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card h-100 border-0 shadow-sm text-center second">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">🏥</div>
+                                <h3 class="card-title h5">Our Services</h3>
+                                <p class="card-text">Explore our comprehensive medical services for all your healthcare needs.</p>
+                                <a href="services.html" class="btn btn-outline-primary btn-sm">View services</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card h-100 border-0 shadow-sm text-center second">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">♿</div>
+                                <h3 class="card-title h5">Patient Support</h3>
+                                <p class="card-text">Resources and assistance for patients with disabilities and special needs.</p>
+                                <a href="accessibility.html" class="btn btn-outline-primary btn-sm">Get support</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card h-100 border-0 shadow-sm text-center second">
+                            <div class="card-body">
+                                <div class="card-icon mb-3" aria-hidden="true">📞</div>
+                                <h3 class="card-title h5">Contact Us</h3>
+                                <p class="card-text">Get in touch with our care team for any questions or assistance.</p>
+                                <a href="contact.html" class="btn btn-outline-primary btn-sm">Contact us</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Welcome Section -->
+        <section class="section" aria-labelledby="welcome-title">
+            <div class="container">
+                <div class="feature-section">
+                    <div class="feature-content">
+                        <h2 id="welcome-title">Welcome to NDIS Insurance scheme</h2>
+                        <p class="lead">We believe healthcare should be accessible to everyone. Our facility is designed with inclusion in mind, providing quality medical care for people of all abilities.</p>
+                        <p>At NDIS Insurance scheme, we understand that each patient is unique. That's why we offer personalized care plans, accessible facilities, and a team of compassionate healthcare professionals dedicated to meeting your specific needs.</p>
+                        <p>Whether you need routine check-ups, specialized treatment, or disability support services, we're here to help you achieve your health goals in a comfortable, inclusive environment.</p>
+                        <a href="services.html" class="btn btn-primary" style="margin-top: 1rem;">Explore Our Services</a>
+                    </div>
+                    <div class="feature-image" role="img" aria-label="Our compassionate medical team at NDIS Insurance scheme">
+                        <img src="images/1.jpg" alt="Medical team of doctors and healthcare professionals at NDIS Insurance scheme" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Preview Section -->
+        <section class="section section-alt" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title" class="text-center">Ourhhh Medical Services</h2>
+                <p class="lead text-center mx-auto" style="max-width: 700px; margin-bottom: 3rem;">Comprehensive healthcare services designed with accessibility and patient comfort in mind.</p>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="card second h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="card-icon mb-3 mt-3" aria-hidden="true">🩺</div>
+                                <h3 class="card-title h5">General Medicine</h3>
+                                <p class="card-text">Comprehensive health check-ups, preventive care, and treatment for common illnesses and conditions.</p>
+                                <a href="services.html#general" class="btn btn-outline-primary btn-sm">Learn more</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <article class="card second h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="card-icon mb-3 mt-3" aria-hidden="true">🧠</div>
+                                <h3 class="card-title h5">Specialized Care</h3>
+                                <p class="card-text">Disability-friendly medical services including neurology, rehabilitation, and mental health support.</p>
+                                <a href="services.html#specialized" class="btn btn-outline-primary btn-sm">Learn more</a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <article class="card h-100 second border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="card-icon mb-3 mt-3" aria-hidden="true">🤝</div>
+                                <h3 class="card-title h5">Rehabilitation</h3>
+                                <p class="card-text">Physical therapy, occupational therapy, and recovery programs tailored to your needs.</p>
+                                <a href="services.html#rehab" class="btn btn-outline-primary btn-sm">Learn more</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Statistics Section -->
+        <section class="section section-purple" aria-labelledby="stats-title">
+            <div class="container">
+                <h2 id="stats-title" class="our-impact text-center mb-5">Our Impact</h2>
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <div class="stat-item">
+                            <h1 class="display-4 fw-bold">15+</h3>
+                            <p>Years of Service</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-item">
+                            <h1 class="display-4 fw-bold">50+</h3>
+                            <p>Specialist Doctors</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-item">
+                            <h1 class="display-4 fw-bold">10,000+</h3>
+                            <p>Patients Served Annually</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-item">
+                            <h1 class="display-4 fw-bold">24/7</h3>
+                            <p>Emergency Care Available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonial Section -->
+        <section class="testimonial-section">
+            <div class="container">
+                <h2 class="text-center mb-5">What Our Patients Say</h2>
+
+                <div class="testimonial-slider">
+                    <div class="testimonial-track">
+
+                        <!-- Cards 1-20 -->
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=1" alt="Sarah M. profile">
+                            <p>The care I received here was exceptional<br>from start to finish. The staff were extremely<br>supportive and made sure I was comfortable.</p>
+                            <h6>Sarah Mitchell</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=2" alt="John D. profile">
+                            <p>From the moment I arrived, the environment<br>felt welcoming and professional. The nurses<br>were attentive and helpful throughout.</p>
+                            <h6>John Davidson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=3" alt="Priya K. profile">
+                            <p>The facilities are modern and very well<br>maintained. Every staff member showed genuine<br>concern for my well-being.</p>
+                            <h6>Priya Kapoor</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=4" alt="Rahul S. profile">
+                            <p>I was impressed by how efficiently everything<br>was handled. The doctors took time to<br>understand my condition in detail.</p>
+                            <h6>Rahul Sharma</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=5" alt="Emma W. profile">
+                            <p>The hospital staff were extremely polite<br>and caring. The treatment process was<br>explained clearly at every stage.</p>
+                            <h6>Emma Williams</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=6" alt="David L. profile">
+                            <p>Clean environment and highly experienced<br>doctors made a huge difference. The support<br>team was always available.</p>
+                            <h6>David Lawson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=7" alt="Anjali R. profile">
+                            <p>The attention to detail in patient care<br>is outstanding. Staff ensured all my concerns<br>were addressed properly.</p>
+                            <h6>Anjali Rao</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=8" alt="Michael T. profile">
+                            <p>Emergency services were quick and efficient.<br>Doctors handled everything professionally<br>during a stressful time.</p>
+                            <h6>Michael Thompson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=9" alt="Fatima A. profile">
+                            <p>The staff treated me like family and ensured<br>I was always comfortable. The doctors were<br>highly knowledgeable.</p>
+                            <h6>Fatima Ahmed</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=10" alt="Robert C. profile">
+                            <p>Outstanding medical care with a personal touch.<br>The rehabilitation services helped me recover<br>faster than expected.</p>
+                            <h6>Robert Chen</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=11" alt="Lisa P. profile">
+                            <p>The pediatric department is wonderful with<br>children. My kids actually look forward to<br>their check-ups now.</p>
+                            <h6>Lisa Parker</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=12" alt="James H. profile">
+                            <p>World-class cardiology department. The surgeons<br>explained the procedure thoroughly and the<br>recovery was smooth.</p>
+                            <h6>James Harrison</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=13" alt="Maria G. profile">
+                            <p>As a senior citizen, I appreciate the patience<br>and respect shown by every staff member.<br>Truly elderly-friendly care.</p>
+                            <h6>Maria Gonzalez</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=14" alt="Ahmed K. profile">
+                            <p>The diagnostic center is equipped with the<br>latest technology. Got my results quickly and<br>explained in detail.</p>
+                            <h6>Ahmed Khan</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=15" alt="Sophie L. profile">
+                            <p>Mental health services here are compassionate<br>and effective. The therapists truly listen and<br>provide excellent guidance.</p>
+                            <h6>Sophie Laurent</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=16" alt="William B. profile">
+                            <p>Physical therapy team is exceptional. They pushed<br>me just enough to recover while keeping my<br>comfort in mind.</p>
+                            <h6>William Brooks</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=17" alt="Nina P. profile">
+                            <p>The maternity ward is beautiful and comfortable.<br>The birthing experience was made so special<br>by the caring team.</p>
+                            <h6>Nina Patel</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=18" alt="Carlos M. profile">
+                            <p>Excellent orthopedic care after my sports injury.<br>Back on my feet sooner than expected thanks<br>to expert treatment.</p>
+                            <h6>Carlos Martinez</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=19" alt="Yuki T. profile">
+                            <p>The oncology department provided hope during<br>a difficult time. Supportive staff and<br>cutting-edge treatments.</p>
+                            <h6>Yuki Tanaka</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=20" alt="Olivia R. profile">
+                            <p>From scheduling to follow-up care, everything<br>was seamless. This is what modern healthcare<br>should look like.</p>
+                            <h6>Olivia Reynolds</h6>
+                        </div>
+
+                        <!-- DUPLICATES for seamless loop -->
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=1" alt="Sarah M. profile">
+                            <p>The care I received here was exceptional<br>from start to finish. The staff were extremely<br>supportive and made sure I was comfortable.</p>
+                            <h6>Sarah Mitchell</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=2" alt="John D. profile">
+                            <p>From the moment I arrived, the environment<br>felt welcoming and professional. The nurses<br>were attentive and helpful throughout.</p>
+                            <h6>John Davidson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=3" alt="Priya K. profile">
+                            <p>The facilities are modern and very well<br>maintained. Every staff member showed genuine<br>concern for my well-being.</p>
+                            <h6>Priya Kapoor</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=4" alt="Rahul S. profile">
+                            <p>I was impressed by how efficiently everything<br>was handled. The doctors took time to<br>understand my condition in detail.</p>
+                            <h6>Rahul Sharma</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=5" alt="Emma W. profile">
+                            <p>The hospital staff were extremely polite<br>and caring. The treatment process was<br>explained clearly at every stage.</p>
+                            <h6>Emma Williams</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=6" alt="David L. profile">
+                            <p>Clean environment and highly experienced<br>doctors made a huge difference. The support<br>team was always available.</p>
+                            <h6>David Lawson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=7" alt="Anjali R. profile">
+                            <p>The attention to detail in patient care<br>is outstanding. Staff ensured all my concerns<br>were addressed properly.</p>
+                            <h6>Anjali Rao</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=8" alt="Michael T. profile">
+                            <p>Emergency services were quick and efficient.<br>Doctors handled everything professionally<br>during a stressful time.</p>
+                            <h6>Michael Thompson</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=9" alt="Fatima A. profile">
+                            <p>The staff treated me like family and ensured<br>I was always comfortable. The doctors were<br>highly knowledgeable.</p>
+                            <h6>Fatima Ahmed</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=10" alt="Robert C. profile">
+                            <p>Outstanding medical care with a personal touch.<br>The rehabilitation services helped me recover<br>faster than expected.</p>
+                            <h6>Robert Chen</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=11" alt="Lisa P. profile">
+                            <p>The pediatric department is wonderful with<br>children. My kids actually look forward to<br>their check-ups now.</p>
+                            <h6>Lisa Parker</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=12" alt="James H. profile">
+                            <p>World-class cardiology department. The surgeons<br>explained the procedure thoroughly and the<br>recovery was smooth.</p>
+                            <h6>James Harrison</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=13" alt="Maria G. profile">
+                            <p>As a senior citizen, I appreciate the patience<br>and respect shown by every staff member.<br>Truly elderly-friendly care.</p>
+                            <h6>Maria Gonzalez</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=14" alt="Ahmed K. profile">
+                            <p>The diagnostic center is equipped with the<br>latest technology. Got my results quickly and<br>explained in detail.</p>
+                            <h6>Ahmed Khan</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=15" alt="Sophie L. profile">
+                            <p>Mental health services here are compassionate<br>and effective. The therapists truly listen and<br>provide excellent guidance.</p>
+                            <h6>Sophie Laurent</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=16" alt="William B. profile">
+                            <p>Physical therapy team is exceptional. They pushed<br>me just enough to recover while keeping my<br>comfort in mind.</p>
+                            <h6>William Brooks</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=17" alt="Nina P. profile">
+                            <p>The maternity ward is beautiful and comfortable.<br>The birthing experience was made so special<br>by the caring team.</p>
+                            <h6>Nina Patel</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=18" alt="Carlos M. profile">
+                            <p>Excellent orthopedic care after my sports injury.<br>Back on my feet sooner than expected thanks<br>to expert treatment.</p>
+                            <h6>Carlos Martinez</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=19" alt="Yuki T. profile">
+                            <p>The oncology department provided hope during<br>a difficult time. Supportive staff and<br>cutting-edge treatments.</p>
+                            <h6>Yuki Tanaka</h6>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <img src="https://i.pravatar.cc/80?img=20" alt="Olivia R. profile">
+                            <p>From scheduling to follow-up care, everything<br>was seamless. This is what modern healthcare<br>should look like.</p>
+                            <h6>Olivia Reynolds</h6>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="display: inline-flex; margin-bottom: 1rem;">
+                        <div class="logo-icon">+</div>
+                        <span class="logo-text">NDIS Insurance scheme</span>
+                    </a>
+                    <p>Providing accessible, inclusive healthcare for everyone. Your health and comfort are our priorities.</p>
+                    <div class="social-links" aria-label="Social media links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                        <li><a href="accessibility.html">Accessibility</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="accessibility.html">Accessibility Info</a></li>
+                        <li><a href="#">Patient Resources</a></li>
+                        <li><a href="#">NDIS Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:180032482273">1800 NDIS CARE</a></li>
+                        <li><a href="mailto:info@ndisinsurance.org">info@ndisinsurance.org</a></li>
+                        <li>123 Care Street, Accessible City</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 NDIS Insurance scheme. All rights reserved. | <a href="#" style="color: rgba(255,255,255,0.6);">Privacy Policy</a> | <a href="#" style="color: rgba(255,255,255,0.6);">Terms of Use</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
