@@ -1,0 +1,91 @@
+GREEN + GLASSMORPHIC UI SYSTEM
+COLORS (only green-based)
+
+Primary green
+
+#22C55E (main)
+#16A34A (dark)
+#4ADE80 (light)
+
+Backgrounds
+
+Dark glass base: #052E16, #064E3B
+Light glass base: rgba(255,255,255,0.05)
+
+Glass layers
+
+rgba(34,197,94,0.15)
+rgba(255,255,255,0.08)
+
+Borders
+
+rgba(255,255,255,0.2)
+rgba(34,197,94,0.3)
+GRADIENTS
+Green glow: #16A34A → #22C55E
+Neon green: #22C55E → #4ADE80
+Dark blend: #052E16 → #16A34A
+GLASSMORPHIC STYLE (core rules)
+Background: transparent green tint
+Blur: 12px – 20px
+Border: thin, semi-transparent
+Shadow: soft + green glow
+
+Effect
+
+Frosted green glass look
+Slight glow from edges
+Background visible but diffused
+UI STRUCTURE
+Everything inside glass cards
+Floating layout (no hard sections)
+Dark background + glowing green UI
+CARDS
+Transparent green layer
+Blur applied
+Soft inner glow
+Slight elevation
+CORNERS
+12px – 16px (balanced)
+Not too round, not sharp
+Clean modern feel
+FONTS
+Sans-serif only
+
+Best match:
+
+Inter
+Poppins
+
+Weights
+
+Heading: bold
+Body: medium
+Labels: light
+
+Color:
+
+White text
+Muted: rgba(255,255,255,0.6)
+BUTTONS
+Solid green OR glass button
+Gradient green for primary
+Glow on hover
+SHADOW / GLOW
+Outer glow: green soft light
+No heavy shadows
+Depth comes from blur + glow
+FINAL LOOK
+Dark background
+Floating glass panels
+Green neon highlights
+Clean typography
+Smooth, futuristic feel
+
+10000% similar into apple IOS theme
+
+ok animations also similar into ios animations and THEMES....
+
+i want the website in HOSPITAL with medicine and GREEN theme and >>>
+ dark GREEN THEME Neon 
+and WITH , Maximum into IOS styling
