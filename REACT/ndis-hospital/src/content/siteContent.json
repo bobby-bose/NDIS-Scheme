@@ -1,0 +1,674 @@
+{
+  "site": {
+    "name": "NDIS Insurance scheme",
+    "topBarMessage": "Healthcare for everyone. Accessibility is our priority.",
+    "logoIcon": "+",
+    "emergencyPhone": "000",
+    "mainPhone": "1800 NDIS CARE",
+    "mainPhoneDigits": "1800 3248 2273",
+    "email": "info@dcitmedical.org",
+    "address": "123 Care Street, Accessible City, AC 2000",
+    "googleMapsUrl": "https://www.google.com/maps?q=Federation+Square+Melbourne+VIC+3000",
+    "copyright": "© 2024 NDIS Insurance scheme. All rights reserved."
+  },
+  "navigation": {
+    "links": [
+      { "label": "Home", "path": "/", "icon": "home" },
+      { "label": "Our Services", "path": "/services", "icon": "services" },
+      { "label": "Accessibility & Support", "path": "/accessibility", "icon": "accessibility" },
+      { "label": "Book Appointment", "path": "/booking", "icon": "calendar" },
+      { "label": "Contact Us", "path": "/contact", "icon": "phone" }
+    ],
+    "skipToContent": "Skip to main content",
+    "menuButtonLabel": "Toggle navigation menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Care for Everyone, Support for All",
+      "subtitle": "NDIS Insurance scheme provides comprehensive healthcare services with specialized support for people with disabilities and their families.",
+      "primaryCta": { "text": "Book an Appointment", "path": "/booking" },
+      "secondaryCta": { "text": "Our Services", "path": "/services" }
+    },
+    "quickAccess": {
+      "title": "Quick Access",
+      "cards": [
+        {
+          "icon": "calendar",
+          "title": "Book Appointment",
+          "description": "Schedule your visit with our specialists quickly and easily online.",
+          "buttonText": "Book now",
+          "path": "/booking"
+        },
+        {
+          "icon": "hospital",
+          "title": "Our Services",
+          "description": "Explore our comprehensive medical services for all your healthcare needs.",
+          "buttonText": "View services",
+          "path": "/services"
+        },
+        {
+          "icon": "accessibility",
+          "title": "Patient Support",
+          "description": "Resources and assistance for patients with disabilities and special needs.",
+          "buttonText": "Get support",
+          "path": "/accessibility"
+        },
+        {
+          "icon": "phone",
+          "title": "Contact Us",
+          "description": "Get in touch with our care team for any questions or assistance.",
+          "buttonText": "Contact us",
+          "path": "/contact"
+        }
+      ]
+    },
+    "welcome": {
+      "title": "Welcome to NDIS Insurance scheme",
+      "leadText": "We believe healthcare should be accessible to everyone. Our facility is designed with inclusion in mind, providing quality medical care for people of all abilities.",
+      "paragraphs": [
+        "At NDIS Insurance scheme, we understand that each patient is unique. That's why we offer personalized care plans, accessible facilities, and a team of compassionate healthcare professionals dedicated to meeting your specific needs.",
+        "Whether you need routine check-ups, specialized treatment, or disability support services, we're here to help you achieve your health goals in a comfortable, inclusive environment."
+      ],
+      "ctaButton": { "text": "Explore Our Services", "path": "/services" },
+      "imageAlt": "Medical team of doctors and healthcare professionals at NDIS Insurance scheme"
+    },
+    "servicesPreview": {
+      "title": "Our Medical Services",
+      "leadText": "Comprehensive healthcare services designed with accessibility and patient comfort in mind.",
+      "cards": [
+        {
+          "icon": "stethoscope",
+          "title": "General Medicine",
+          "description": "Comprehensive health check-ups, preventive care, and treatment for common illnesses and conditions.",
+          "buttonText": "Learn more",
+          "path": "/services#general"
+        },
+        {
+          "icon": "brain",
+          "title": "Specialized Care",
+          "description": "Disability-friendly medical services including neurology, rehabilitation, and mental health support.",
+          "buttonText": "Learn more",
+          "path": "/services#specialized"
+        },
+        {
+          "icon": "handshake",
+          "title": "Rehabilitation",
+          "description": "Physical therapy, occupational therapy, and recovery programs tailored to your needs.",
+          "buttonText": "Learn more",
+          "path": "/services#rehab"
+        }
+      ]
+    },
+    "stats": {
+      "title": "Our Impact",
+      "items": [
+        { "value": "15K+", "label": "Patients Served" },
+        { "value": "50+", "label": "Expert Doctors" },
+        { "value": "25+", "label": "Years Experience" },
+        { "value": "98%", "label": "Patient Satisfaction" }
+      ]
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "cards": [
+        {
+          "image": "/images/6.jpg",
+          "name": "Sarah Johnson",
+          "review": "The accessibility features here are outstanding. As someone who uses a wheelchair, I felt completely accommodated and respected throughout my entire visit.",
+          "rating": 5
+        },
+        {
+          "image": "/images/7.jpg",
+          "name": "Michael Chen",
+          "review": "The staff went above and beyond to ensure my father, who has dementia, felt comfortable. Their patience and understanding made all the difference.",
+          "rating": 5
+        },
+        {
+          "image": "/images/8.jpg",
+          "name": "Emily Rodriguez",
+          "review": "Finally, a medical facility that truly understands disability support. The easy read materials and extended appointment times are game changers.",
+          "rating": 5
+        },
+        {
+          "image": "/images/9.png",
+          "name": "David Thompson",
+          "review": "The NDIS coordination services helped me maximize my plan funding. The care coordination team is exceptional and truly cares about patient outcomes.",
+          "rating": 5
+        },
+        {
+          "image": "/images/12.jpg",
+          "name": "Priya Patel",
+          "review": "From the moment we arrived, the sensory-friendly environment made my autistic son's visit so much easier. The staff understood his needs perfectly.",
+          "rating": 5
+        },
+        {
+          "image": "/images/16.jpg",
+          "name": "James Wilson",
+          "review": "The interpreter service was excellent. Being able to communicate in my native language during a medical appointment reduced my anxiety significantly.",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  "services": {
+    "page": {
+      "title": "Our Medical Services",
+      "leadText": "NDIS Insurance scheme offers a wide range of healthcare services designed to meet the diverse needs of our community, with particular expertise in accessible and inclusive care."
+    },
+    "breadcrumb": {
+      "items": [
+        { "label": "Home", "path": "/" },
+        { "label": "Our Services", "path": "/services" }
+      ]
+    },
+    "heroImageAlt": "Modern NDIS Insurance scheme facility with accessible entrance and welcoming environment",
+    "categories": [
+      {
+        "id": "general",
+        "icon": "stethoscope",
+        "title": "General Healthcare",
+        "description": "Our general healthcare services focus on preventive care and maintaining your overall wellbeing. We provide comprehensive health assessments and ongoing care for common health conditions.",
+        "items": [
+          "Routine check-ups and preventive care, including health screenings and wellness assessments",
+          "Chronic disease management for conditions such as diabetes, asthma, heart disease, and arthritis",
+          "Vaccinations and immunizations for all age groups, including flu shots and travel vaccines",
+          "Health screenings including blood pressure monitoring, cholesterol checks, and cancer screenings",
+          "Minor surgical procedures and wound care in our fully accessible treatment rooms",
+          "Women's health services including Pap smears, breast examinations, and family planning",
+          "Men's health assessments and prostate health screenings"
+        ],
+        "callout": {
+          "type": "info",
+          "title": "Important Information",
+          "message": "We offer extended appointment times for patients who require additional support or have complex communication needs. Please mention this when booking."
+        }
+      },
+      {
+        "id": "specialized",
+        "icon": "brain",
+        "title": "Specialized Medical Services",
+        "description": "Our specialized services cater to patients with specific medical needs, including neurological conditions, rehabilitation requirements, and mental health support.",
+        "items": [
+          "Neurology services for conditions including epilepsy, multiple sclerosis, Parkinson's disease, and stroke recovery",
+          "Rehabilitation medicine with personalized programs for physical recovery and functional improvement",
+          "Physical therapy delivered by qualified physiotherapists in our accessible therapy suites",
+          "Occupational therapy to help you maintain independence in daily activities",
+          "Speech pathology services for communication and swallowing difficulties",
+          "Mental health services including counseling, psychology, and psychiatric consultations",
+          "Pain management programs combining medication, therapy, and alternative treatments",
+          "Neuropsychological assessments and cognitive rehabilitation"
+        ],
+        "callout": {
+          "type": "teal",
+          "title": "Accessibility Note",
+          "message": "All our specialized treatment rooms are fully wheelchair accessible with adjustable equipment and plenty of space for support persons and mobility aids."
+        }
+      },
+      {
+        "id": "accessible",
+        "icon": "accessibility",
+        "title": "Accessible Care Services",
+        "description": "We are committed to making healthcare accessible to everyone. Our services are designed to remove barriers and ensure all patients can receive quality care.",
+        "items": [
+          "Wheelchair-accessible examination rooms with adjustable beds and transfer equipment",
+          "Sign language interpretation available on request with 48 hours notice",
+          "Easy read information materials with plain language and visual supports",
+          "Support for sensory sensitivities including quiet appointment times and dimmed lighting",
+          "Communication boards and assistive communication devices available",
+          "Pre-visit orientation tours to familiarize yourself with our facilities",
+          "Extended appointment times for patients requiring additional support",
+          "Home visit services for patients with significant mobility limitations"
+        ]
+      },
+      {
+        "id": "emergency",
+        "icon": "alert",
+        "title": "Emergency Services",
+        "description": "Our emergency department is open 24 hours a day, 7 days a week, providing urgent care when you need it most.",
+        "items": [
+          "24/7 emergency department staffed by experienced emergency medicine specialists",
+          "Ambulance services coordination for urgent transport to our facility",
+          "Trauma care for serious injuries with immediate access to surgical facilities",
+          "Critical care unit for patients requiring intensive monitoring and treatment",
+          "Resuscitation facilities equipped with the latest life-saving technology",
+          "Accessible emergency facilities designed for patients with disabilities",
+          "Interpreter services available for emergency situations"
+        ],
+        "callout": {
+          "type": "warning",
+          "title": "Emergency Contact",
+          "message": "For life-threatening emergencies, call 000 immediately. Our emergency department is located at the main entrance with drop-off directly at the emergency doors."
+        }
+      },
+      {
+        "id": "rehab",
+        "icon": "handshake",
+        "title": "Patient Support Services",
+        "description": "Beyond medical treatment, we provide comprehensive support services to help you navigate your healthcare journey.",
+        "items": [
+          "Care coordination for patients with complex health needs or multiple conditions",
+          "NDIS support coordination to help you maximize your plan funding",
+          "Family counseling and support for carers and family members",
+          "Patient advocacy services to help you understand your rights and options",
+          "Referral services to connect you with community support programs",
+          "Medication management and pharmacy consultation services",
+          "Dietary and nutrition counseling with accessible information formats",
+          "Social work services for practical and emotional support"
+        ]
+      }
+    ],
+    "finalCta": {
+      "type": "info",
+      "title": "Need Help Choosing a Service?",
+      "message": "Not sure which service is right for you? Contact our friendly team or call us at 1800 NDIS CARE. We can help you find the right care for your needs."
+    }
+  },
+  "accessibility": {
+    "page": {
+      "title": "Accessibility and Patient Support",
+      "leadText": "We are committed to providing healthcare that everyone can access. Our facilities, staff, and services are designed to support people with disabilities and additional needs."
+    },
+    "breadcrumb": {
+      "items": [
+        { "label": "Home", "path": "/" },
+        { "label": "Accessibility & Support", "path": "/accessibility" }
+      ]
+    },
+    "heroImageAlt": "Elderly patient using walker being assisted by caring healthcare staff in accessible facility",
+    "physicalAccessibility": {
+      "title": "Physical Accessibility",
+      "leadText": "Our facilities have been designed from the ground up with accessibility in mind. Every area of our hospital is accessible to people with mobility impairments.",
+      "cards": [
+        {
+          "icon": "door",
+          "title": "Building Access",
+          "items": [
+            "Step-free entry at all entrances",
+            "Automatic doors with wide clearance",
+            "Wide corridors (1.8m minimum)",
+            "Accessible parking spaces near entrance",
+            "Drop-off zones with level access"
+          ]
+        },
+        {
+          "icon": "restroom",
+          "title": "Accessible Facilities",
+          "items": [
+            "Accessible restrooms on every floor",
+            "Adult changing facilities available",
+            "Accessible examination rooms",
+            "Adjustable height examination beds",
+            "Hoist and transfer equipment"
+          ]
+        },
+        {
+          "icon": "eye",
+          "title": "Visual Accessibility",
+          "items": [
+            "High contrast signage throughout",
+            "Braille and tactile signage",
+            "Large print information materials",
+            "Tactile ground surface indicators",
+            "Good lighting in all areas"
+          ]
+        }
+      ]
+    },
+    "sensoryAccommodations": {
+      "title": "Sensory Accommodations",
+      "leadText": "We understand that hospital environments can be overwhelming for people with sensory sensitivities. We offer accommodations to make your visit more comfortable.",
+      "cards": [
+        { "icon": "volume", "title": "Quiet Spaces", "description": "We have designated quiet spaces available for sensory breaks. These areas feature dimmed lighting, comfortable seating, and minimal background noise." },
+        { "icon": "lightbulb", "title": "Lighting Options", "description": "Many of our rooms have adjustable lighting. We can dim lights or turn off fluorescent lighting upon request to reduce sensory overload." },
+        { "icon": "headphones", "title": "Noise Reduction", "description": "Noise-reducing headphones are available, and we can schedule appointments during quieter times of the day if needed." },
+        { "icon": "sofa", "title": "Comfort Items", "description": "Weighted blankets, fidget tools, and other comfort items are available to help you feel more at ease during your appointment." },
+        { "icon": "flower", "title": "Scent-Free Zones", "description": "We maintain scent-free areas for patients with chemical sensitivities. Our staff uses fragrance-free products in these zones." },
+        { "icon": "thermometer", "title": "Temperature Control", "description": "Individual temperature controls in rooms allow you to adjust the environment to your comfort level during appointments." },
+        { "icon": "timer", "title": "Extended Time", "description": "We offer extended appointment times with no rush, allowing you to process information and respond at your own pace." },
+        { "icon": "walk", "title": "Movement Breaks", "description": "We encourage movement breaks during longer appointments. You can stand, stretch, or walk around as needed." },
+        { "icon": "list", "title": "Visual Schedules", "description": "We provide visual schedules and social stories to help you prepare for appointments and know what to expect." }
+      ]
+    },
+    "communicationSupport": {
+      "title": "Communication Support",
+      "leadText": "We offer various communication support services to ensure you can effectively communicate with our healthcare team.",
+      "cards": [
+        { "icon": "hand", "title": "Auslan Interpreters", "description": "Auslan interpreters are available on request. Please let us know when booking if you need an interpreter, preferably 48 hours in advance." },
+        { "icon": "document", "title": "Easy Read Materials", "description": "We provide information in Easy Read format with plain language, visual supports, and clear layouts to help everyone understand." },
+        { "icon": "chat", "title": "Communication Boards", "description": "We have communication boards and assistive communication devices available for patients who are non-verbal or have speech difficulties." },
+        { "icon": "globe", "title": "Multilingual Support", "description": "Our staff includes multilingual healthcare professionals, and we can arrange interpreter services for over 100 languages." },
+        { "icon": "smartphone", "title": "Digital Communication", "description": "We offer SMS reminders, email notifications, and video call consultations for patients who prefer digital methods." },
+        { "icon": "headphones2", "title": "Hearing Loop Systems", "description": "Hearing loop systems are available in reception and consultation rooms for patients with hearing aids." }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Do I need a referral to access your services?",
+          "answer": "Many of our services are available without a referral, including general check-ups and NDIS support coordination. However, some specialist services may require a referral from your GP. Please call us to discuss your specific needs."
+        },
+        {
+          "question": "How do I book an appointment with accessibility support?",
+          "answer": "When booking online or by phone, simply let us know about any accessibility needs you have. We will ensure appropriate accommodations are in place before your arrival, including extended appointment times if needed."
+        },
+        {
+          "question": "Can I bring a support person to my appointment?",
+          "answer": "Yes, support persons, family members, or carers are welcome at all appointments. We have space in our examination rooms for support persons, and they can assist with communication if needed."
+        },
+        {
+          "question": "What if I need an interpreter?",
+          "answer": "We provide interpreter services including Auslan for Deaf patients. Please request an interpreter when booking your appointment, preferably 48 hours in advance, so we can arrange this for you."
+        },
+        {
+          "question": "Is there parking for people with disabilities?",
+          "answer": "Yes, we have multiple accessible parking spaces located close to the main entrance. All parking areas have level access to the building entrance with automatic doors."
+        },
+        {
+          "question": "What are your emergency procedures for patients with disabilities?",
+          "answer": "Our emergency department is fully accessible and our staff are trained in disability-aware emergency care. We have communication boards available and can contact interpreters quickly if needed."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Need More Information?",
+      "text": "Our accessibility team is here to answer any questions about our facilities and services. Contact us to discuss your specific needs.",
+      "primaryButton": { "text": "Contact Us", "path": "/contact" },
+      "secondaryButton": { "text": "Book Appointment", "path": "/booking" }
+    }
+  },
+  "booking": {
+    "page": {
+      "title": "Book an Appointment",
+      "leadText": "Schedule your visit with our medical team. If you have specific accessibility needs, please let us know so we can prepare accordingly."
+    },
+    "breadcrumb": {
+      "items": [
+        { "label": "Home", "path": "/" },
+        { "label": "Book Appointment", "path": "/booking" }
+      ]
+    },
+    "heroImageAlt": "Caring nurse providing support to elderly patient during consultation",
+    "form": {
+      "sections": [
+        {
+          "title": "Personal Information",
+          "fields": [
+            { "id": "firstName", "label": "First Name", "type": "text", "required": true, "placeholder": "Enter your first name", "validation": "name" },
+            { "id": "lastName", "label": "Last Name", "type": "text", "required": true, "placeholder": "Enter your last name", "validation": "name" },
+            { "id": "dob", "label": "Date of Birth", "type": "date", "required": true, "validation": "none" },
+            { "id": "phone", "label": "Phone Number", "type": "tel", "required": true, "placeholder": "e.g., 0412 345 678", "helperText": "We'll use this to confirm your appointment.", "validation": "phone" },
+            { "id": "email", "label": "Email Address", "type": "email", "required": false, "placeholder": "your.email@example.com", "helperText": "Optional. Used for appointment reminders.", "validation": "email" },
+            { "id": "medicare", "label": "Medicare Number", "type": "text", "required": false, "placeholder": "Enter your Medicare number", "helperText": "If you don't have Medicare, leave this blank.", "validation": "none" }
+          ]
+        },
+        {
+          "title": "Appointment Details",
+          "fields": [
+            { "id": "serviceType", "label": "Type of Service", "type": "select", "required": true, "options": [
+              { "value": "", "label": "Select a service" },
+              { "value": "general", "label": "General Check-up" },
+              { "value": "specialist", "label": "Specialist Consultation" },
+              { "value": "followup", "label": "Follow-up Appointment" },
+              { "value": "vaccination", "label": "Vaccination" },
+              { "value": "therapy", "label": "Therapy Session" },
+              { "value": "disability", "label": "Disability Support Consultation" },
+              { "value": "mental", "label": "Mental Health Appointment" },
+              { "value": "other", "label": "Other" }
+            ]},
+            { "id": "preferredDate", "label": "Preferred Date", "type": "date", "required": true },
+            { "id": "preferredTime", "label": "Preferred Time", "type": "select", "required": true, "options": [
+              { "value": "", "label": "Select a time" },
+              { "value": "morning", "label": "Morning (8:00 AM - 12:00 PM)" },
+              { "value": "afternoon", "label": "Afternoon (12:00 PM - 5:00 PM)" },
+              { "value": "evening", "label": "Evening (5:00 PM - 8:00 PM)" }
+            ]}
+          ],
+          "radioGroup": {
+            "id": "firstVisit",
+            "label": "Is this your first visit to NDIS Insurance scheme?",
+            "required": true,
+            "options": [
+              { "value": "yes", "label": "Yes, this is my first visit" },
+              { "value": "no", "label": "No, I have visited before" }
+            ]
+          }
+        },
+        {
+          "title": "Accessibility Requirements",
+          "leadText": "Let us know your needs so we can prepare a comfortable experience.",
+          "checkboxLabel": "Select applicable options",
+          "checkboxes": [
+            { "id": "wheelchair", "label": "Wheelchair access", "value": "wheelchair" },
+            { "id": "interpreter", "label": "Interpreter required", "value": "interpreter" },
+            { "id": "extended", "label": "Extended time", "value": "extended" },
+            { "id": "sensory", "label": "Low sensory environment", "value": "sensory" },
+            { "id": "easyread", "label": "Easy read materials", "value": "easyread" },
+            { "id": "support", "label": "Support person", "value": "support" },
+            { "id": "orientation", "label": "Orientation tour", "value": "orientation" },
+            { "id": "other", "label": "Other", "value": "other" }
+          ],
+          "conditionalField": {
+            "id": "interpreterLanguage",
+            "label": "Interpreter language",
+            "placeholder": "e.g., Arabic, Hindi",
+            "showWhen": "interpreter"
+          }
+        },
+        {
+          "title": "Additional Information",
+          "fields": [
+            { "id": "additionalNotes", "label": "Anything else we should know?", "type": "textarea", "required": false, "placeholder": "Please tell us about any specific requirements or questions you have...", "rows": 4 }
+          ]
+        }
+      ],
+      "buttons": {
+        "submit": "Book Appointment",
+        "cancel": "Cancel"
+      },
+      "validationMessages": {
+        "required": "This field is required",
+        "name": "Please enter only letters and spaces",
+        "phone": "Please enter a valid Australian phone number",
+        "email": "Please enter a valid email address",
+        "medicare": "Please enter a valid Medicare number"
+      }
+    },
+    "whatHappensNext": {
+      "title": "What happens next?",
+      "steps": [
+        { "icon": "check", "title": "Confirmation", "description": "We'll send you an SMS confirmation within 15 minutes" },
+        { "icon": "bell", "title": "Reminder", "description": "You'll receive a reminder 24 hours before your appointment" },
+        { "icon": "accessibility", "title": "Preparation", "description": "Our team will prepare any accessibility accommodations you've requested" },
+        { "icon": "calendar", "title": "Your Visit", "description": "Arrive 10 minutes early for your scheduled appointment" }
+      ]
+    },
+    "helpCards": {
+      "title": "Need Help?",
+      "cards": [
+        { "icon": "phone", "title": "Call us", "description": "1800 NDIS CARE", "action": "Call now" },
+        { "icon": "email", "title": "Email us", "description": "bookings@dcitmedical.org", "action": "Send email" },
+        { "icon": "accessibility", "title": "Accessibility support", "description": "We can help with special requirements", "action": "Learn more" }
+      ]
+    }
+  },
+  "contact": {
+    "page": {
+      "title": "Contact NDIS Insurance scheme",
+      "leadText": "We're here to help. Reach out to us with any questions, concerns, or feedback about our services."
+    },
+    "breadcrumb": {
+      "items": [
+        { "label": "Home", "path": "/" },
+        { "label": "Contact Us", "path": "/contact" }
+      ]
+    },
+    "emergencyBanner": {
+      "type": "warning",
+      "title": "Medical Emergency",
+      "message": "If you are experiencing a medical emergency, call 000 immediately. For after-hours urgent care, our emergency department is open 24/7 at the main entrance."
+    },
+    "contactMethods": {
+      "title": "How to Reach Us",
+      "cards": [
+        {
+          "icon": "phone",
+          "title": "Phone",
+          "phone": "1800 NDIS CARE",
+          "phoneDigits": "1800 3248 2273",
+          "details": [
+            { "label": "General Inquiries", "value": "Option 1" },
+            { "label": "Appointments", "value": "Option 2" },
+            { "label": "Accessibility Support", "value": "Option 3" }
+          ],
+          "hours": [
+            "Monday - Friday: 8:00 AM - 8:00 PM",
+            "Weekends: 9:00 AM - 5:00 PM",
+            "Emergency: 24/7"
+          ]
+        },
+        {
+          "icon": "location",
+          "title": "Visit Us",
+          "address": ["123 Care Street", "Accessible City, AC 2000"],
+          "details": [
+            { "label": "Main Entrance", "value": "Fully accessible" },
+            { "label": "Reception", "value": "Open 24/7" },
+            { "label": "Parking", "value": "Accessible parking on Level P1" }
+          ],
+          "button": { "text": "View Map", "action": "scrollToMap" }
+        },
+        {
+          "icon": "email",
+          "title": "Email & Online",
+          "emails": [
+            { "label": "General", "address": "info@dcitmedical.org" },
+            { "label": "Appointments", "address": "bookings@dcitmedical.org" },
+            { "label": "Accessibility Officer", "address": "access@dcitmedical.org" },
+            { "label": "Website Feedback", "address": "feedback@dcitmedical.org" }
+          ]
+        }
+      ]
+    },
+    "map": {
+      "title": "Our Location",
+      "subtitle": "Easy to find and fully accessible",
+      "address": "123 Care Street, Accessible City, AC 2000",
+      "nearby": "Located near Accessible City Central Station",
+      "button": { "text": "Get Directions", "url": "https://www.google.com/maps?q=Federation+Square+Melbourne+VIC+3000" },
+      "imageAlt": "NDIS Insurance scheme modern facility with welcoming entrance and accessible features"
+    },
+    "contactForm": {
+      "title": "Send Us a Message",
+      "subtitle": "Have a question or feedback? Fill out the form below and we'll get back to you within 24 hours.",
+      "fields": [
+        { "id": "contactName", "label": "Your Name", "type": "text", "required": true, "placeholder": "Enter your full name", "validation": "name" },
+        { "id": "contactEmail", "label": "Email Address", "type": "email", "required": true, "placeholder": "your.email@example.com", "validation": "email" },
+        { "id": "contactPhone", "label": "Phone Number", "type": "tel", "required": false, "placeholder": "Your phone number (optional)", "validation": "phone" },
+        { "id": "contactTopic", "label": "Topic", "type": "select", "required": true, "options": [
+          { "value": "", "label": "Select a topic" },
+          { "value": "general", "label": "General Inquiry" },
+          { "value": "appointment", "label": "Appointment Question" },
+          { "value": "accessibility", "label": "Accessibility Query" },
+          { "value": "feedback", "label": "Website Feedback" },
+          { "value": "complaint", "label": "Complaint or Concern" },
+          { "value": "other", "label": "Other" }
+        ]},
+        { "id": "contactMessage", "label": "Your Message", "type": "textarea", "required": true, "placeholder": "Please provide details about your inquiry...", "rows": 6, "validation": "none" }
+      ],
+      "submitButton": "Send Message",
+      "validationMessages": {
+        "required": "This field is required",
+        "name": "Please enter only letters and spaces",
+        "email": "Please enter a valid email address",
+        "phone": "Please enter a valid phone number"
+      }
+    },
+    "departments": {
+      "title": "Specific Department Contacts",
+      "items": [
+        { "title": "Appointments", "description": "Book, change, or cancel appointments", "phone": "1800 NDIS CARE", "email": "bookings@dcitmedical.org" },
+        { "title": "Accessibility Officer", "description": "Accessibility questions and support", "phone": "1800 NDIS CARE (Option 3)", "email": "access@dcitmedical.org" },
+        { "title": "Patient Advocacy", "description": "Feedback, complaints, and advocacy", "phone": "1800 NDIS CARE", "email": "advocacy@dcitmedical.org" },
+        { "title": "NDIS Coordinator", "description": "NDIS plan and support coordination", "phone": "1800 NDIS CARE", "email": "ndis@dcitmedical.org" },
+        { "title": "Emergency Services", "description": "24/7 emergency care and triage", "phone": "000 Emergency", "email": "emergency@dcitmedical.org" },
+        { "title": "General Medicine", "description": "Primary care and family medicine", "phone": "1800 NDIS CARE", "email": "general@dcitmedical.org" },
+        { "title": "Pediatrics", "description": "Child health and pediatric services", "phone": "1800 NDIS CARE (Option 4)", "email": "pediatrics@dcitmedical.org" },
+        { "title": "Mental Health", "description": "Psychiatry and counseling services", "phone": "1800 NDIS CARE", "email": "mentalhealth@dcitmedical.org" }
+      ]
+    }
+  },
+  "cookieConsent": {
+    "title": "Cookie Preferences",
+    "message": "We use cookies to enhance your browsing experience, serve personalized content, and analyze our traffic. By clicking 'Accept All', you consent to our use of cookies.",
+    "buttons": {
+      "accept": "Accept All",
+      "reject": "Reject Non-Essential",
+      "customize": "Customize"
+    },
+    "privacyLink": { "text": "Privacy Policy", "path": "/privacy" }
+  },
+  "footer": {
+    "brand": {
+      "description": "Providing accessible, inclusive healthcare for everyone."
+    },
+    "columns": [
+      {
+        "title": "Quick Links",
+        "links": [
+          { "label": "Our Services", "path": "/services" },
+          { "label": "Book Appointment", "path": "/booking" },
+          { "label": "Accessibility", "path": "/accessibility" },
+          { "label": "Contact Us", "path": "/contact" }
+        ]
+      },
+      {
+        "title": "Support",
+        "links": [
+          { "label": "Accessibility Info", "path": "/accessibility" },
+          { "label": "Patient Resources", "path": "#" },
+          { "label": "NDIS Support", "path": "#" },
+          { "label": "FAQ", "path": "/accessibility" }
+        ]
+      },
+      {
+        "title": "Contact",
+        "items": [
+          { "type": "phone", "value": "1800 NDIS CARE" },
+          { "type": "email", "value": "info@dcitmedical.org" },
+          { "type": "address", "value": "123 Care Street, Accessible City" }
+        ]
+      }
+    ],
+    "social": [
+      { "platform": "facebook", "label": "Facebook" },
+      { "platform": "twitter", "label": "Twitter" },
+      { "platform": "linkedin", "label": "LinkedIn" },
+      { "platform": "youtube", "label": "YouTube" }
+    ]
+  },
+  "validation": {
+    "regex": {
+      "name": "^[a-zA-Z\\s]+$",
+      "email": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+      "phone": "^(\\+?61|0)[2-478]([ -]?[0-9]){8}$",
+      "medicare": "^[0-9]{10,11}$"
+    },
+    "messages": {
+      "required": "This field is required",
+      "invalidName": "Please enter only letters and spaces. Numbers and special characters are not allowed.",
+      "invalidEmail": "Please enter a valid email address (e.g., name@example.com)",
+      "invalidPhone": "Please enter a valid Australian phone number (e.g., 0412 345 678 or +61 412 345 678)",
+      "invalidMedicare": "Please enter a valid Medicare number (10-11 digits)"
+    }
+  },
+  "toastMessages": {
+    "formSuccess": "Your submission was successful!",
+    "formError": "Please check the form and try again.",
+    "fieldError": "Please correct the errors in the form.",
+    "appointmentBooked": "Appointment request submitted successfully! We'll contact you to confirm.",
+    "messageSent": "Your message has been sent. We'll get back to you within 24 hours.",
+    "cookiesAccepted": "Cookie preferences saved.",
+    "cookiesRejected": "Non-essential cookies disabled."
+  }
+}
